@@ -1,0 +1,1292 @@
+{
+    "156493": {
+        "query": "do goldfish grow",
+        "specific_queries": [
+            {
+                "qid": "156493000",
+                "query": "Do goldfish grow in a small home aquarium ",
+                "bert_score": 0.9389867186546326
+            },
+            {
+                "qid": "156493003",
+                "query": "Do goldfish grow continuously throughout their lifespan in a large tank ",
+                "bert_score": 0.9209871292114258
+            },
+            {
+                "qid": "156493001",
+                "query": "Will goldfish grow bigger when kept in outdoor ponds ",
+                "bert_score": 0.9197924733161926
+            },
+            {
+                "qid": "156493004",
+                "query": "Can goldfish grow to their full size when living in a crowded fish bowl ",
+                "bert_score": 0.9186964631080627
+            },
+            {
+                "qid": "156493002",
+                "query": "How much do goldfish grow in their first year under optimal conditions ",
+                "bert_score": 0.8928341865539551
+            }
+        ]
+    },
+    "1110199": {
+        "query": "what is wifi vs bluetooth",
+        "specific_queries": [
+            {
+                "qid": "1110199000",
+                "query": "What are the differences between WiFi and Bluetooth for connecting devices in a smart home ",
+                "bert_score": 0.9038262963294983
+            },
+            {
+                "qid": "1110199001",
+                "query": "How does WiFi compare to Bluetooth when it comes to data transfer speeds in a crowded office environment ",
+                "bert_score": 0.9030207395553589
+            },
+            {
+                "qid": "1110199004",
+                "query": "How do WiFi and Bluetooth differ in their range and reliability for outdoor use during a camping trip ",
+                "bert_score": 0.8903125524520874
+            },
+            {
+                "qid": "1110199002",
+                "query": "Can you explain the pros and cons of using WiFi vs Bluetooth for wireless headphones while traveling ",
+                "bert_score": 0.8879116177558899
+            },
+            {
+                "qid": "1110199003",
+                "query": "What are the key distinctions between WiFi and Bluetooth in terms of security features when setting up a public network in a cafe ",
+                "bert_score": 0.8861677050590515
+            }
+        ]
+    },
+    "1063750": {
+        "query": "why did the us volunterilay enter ww1",
+        "specific_queries": [
+            {
+                "qid": "1063750000",
+                "query": "Why did the United States voluntarily enter World War I despite its initial policy of neutrality ",
+                "bert_score": 0.8426994681358337
+            },
+            {
+                "qid": "1063750001",
+                "query": "What factors led the U S  to voluntarily join World War I, considering the significant impact on its economy and society ",
+                "bert_score": 0.8310334086418152
+            },
+            {
+                "qid": "1063750003",
+                "query": "Given the geographical distance from the main conflict zones in Europe, why did the U S  voluntarily enter World War I ",
+                "bert_score": 0.8286151885986328
+            },
+            {
+                "qid": "1063750002",
+                "query": "In the context of global alliances, why did the U S  voluntarily enter World War I and support the Entente Powers ",
+                "bert_score": 0.8269713521003723
+            },
+            {
+                "qid": "1063750004",
+                "query": "How did events like the sinking of the Lusitania and the Zimmermann Telegram influence the U S  to voluntarily enter World War I ",
+                "bert_score": 0.8264095783233643
+            }
+        ]
+    },
+    "130510": {
+        "query": "definition declaratory judgment",
+        "specific_queries": [
+            {
+                "qid": "130510000",
+                "query": "What is the definition of a declaratory judgment in the context of US federal court proceedings ",
+                "bert_score": 0.8967362642288208
+            },
+            {
+                "qid": "130510003",
+                "query": "What is the meaning of a declaratory judgment in the context of employment law cases in Australia ",
+                "bert_score": 0.89085853099823
+            },
+            {
+                "qid": "130510001",
+                "query": "Can you explain the definition of a declaratory judgment when it comes to resolving insurance disputes in Canada ",
+                "bert_score": 0.8889538049697876
+            },
+            {
+                "qid": "130510004",
+                "query": "Could you provide the definition of a declaratory judgment as it applies to environmental regulation challenges in the United Kingdom ",
+                "bert_score": 0.8853941559791565
+            },
+            {
+                "qid": "130510002",
+                "query": "How would you define a declaratory judgment in a scenario involving intellectual property rights in the European Union ",
+                "bert_score": 0.8777554631233215
+            }
+        ]
+    },
+    "489204": {
+        "query": "right pelvic pain causes",
+        "specific_queries": [
+            {
+                "qid": "489204000",
+                "query": "What are the common causes of right pelvic pain in women during pregnancy ",
+                "bert_score": 0.8949706554412842
+            },
+            {
+                "qid": "489204002",
+                "query": "What are the possible causes of right pelvic pain that worsens at night in an elderly patient ",
+                "bert_score": 0.8899577856063843
+            },
+            {
+                "qid": "489204004",
+                "query": "What are the potential causes of right pelvic pain that is accompanied by fever and nausea in an adult ",
+                "bert_score": 0.8878172039985657
+            },
+            {
+                "qid": "489204003",
+                "query": "What might be causing right pelvic pain in a teenager who just started menstruating ",
+                "bert_score": 0.8826771378517151
+            },
+            {
+                "qid": "489204001",
+                "query": "What could be causing right pelvic pain in a 30 year old male who recently started running ",
+                "bert_score": 0.8697476387023926
+            }
+        ]
+    },
+    "573724": {
+        "query": "what are the social determinants of health",
+        "specific_queries": [
+            {
+                "qid": "573724000",
+                "query": "What are the key social determinants of health in urban areas with high poverty rates ",
+                "bert_score": 0.95079505443573
+            },
+            {
+                "qid": "573724004",
+                "query": "What are the primary social determinants of health for immigrant populations in metropolitan cities ",
+                "bert_score": 0.9499300122261047
+            },
+            {
+                "qid": "573724001",
+                "query": "How do social determinants of health impact the elderly population in rural communities ",
+                "bert_score": 0.9418655037879944
+            },
+            {
+                "qid": "573724002",
+                "query": "What are the most significant social determinants of health for children in low income families ",
+                "bert_score": 0.9414964914321899
+            },
+            {
+                "qid": "573724003",
+                "query": "How do social determinants of health affect outcomes in regions with limited access to healthcare services ",
+                "bert_score": 0.9291902780532837
+            }
+        ]
+    },
+    "168216": {
+        "query": "does legionella pneumophila cause pneumonia",
+        "specific_queries": [
+            {
+                "qid": "168216001",
+                "query": "Can legionella pneumophila found in water cooling systems lead to pneumonia outbreaks ",
+                "bert_score": 0.9370230436325073
+            },
+            {
+                "qid": "168216000",
+                "query": "In hospital settings, does legionella pneumophila cause pneumonia among patients ",
+                "bert_score": 0.9193361401557922
+            },
+            {
+                "qid": "168216002",
+                "query": "For individuals with compromised immune systems, does legionella pneumophila cause pneumonia more frequently ",
+                "bert_score": 0.9095985889434814
+            },
+            {
+                "qid": "168216004",
+                "query": "During summer months, does legionella pneumophila in air conditioning units contribute to pneumonia cases ",
+                "bert_score": 0.9056685566902161
+            },
+            {
+                "qid": "168216003",
+                "query": "In cases of community acquired pneumonia, is legionella pneumophila a common causative agent ",
+                "bert_score": 0.9020386934280396
+            }
+        ]
+    },
+    "1133167": {
+        "query": "how is the weather in jamaica",
+        "specific_queries": [
+            {
+                "qid": "1133167001",
+                "query": "How is the weather in Jamaica during the month of December ",
+                "bert_score": 0.9375059604644775
+            },
+            {
+                "qid": "1133167003",
+                "query": "What is the weather like in Jamaica right now, specifically in Kingston ",
+                "bert_score": 0.923093318939209
+            },
+            {
+                "qid": "1133167000",
+                "query": "What is the current weather forecast for Jamaica for this weekend ",
+                "bert_score": 0.9140669107437134
+            },
+            {
+                "qid": "1133167004",
+                "query": "How will the weather be in Jamaica next week for my vacation ",
+                "bert_score": 0.904331624507904
+            },
+            {
+                "qid": "1133167002",
+                "query": "Can you provide the weather conditions in Montego Bay, Jamaica, for tomorrow ",
+                "bert_score": 0.8896040320396423
+            }
+        ]
+    },
+    "527433": {
+        "query": "types of dysarthria from cerebral palsy",
+        "specific_queries": [
+            {
+                "qid": "527433002",
+                "query": "What types of dysarthria are typically observed in patients with cerebral palsy who are undergoing speech therapy ",
+                "bert_score": 0.9064517021179199
+            },
+            {
+                "qid": "527433000",
+                "query": "What are the common types of dysarthria that affect individuals with cerebral palsy in early childhood ",
+                "bert_score": 0.9063088297843933
+            },
+            {
+                "qid": "527433001",
+                "query": "Can you list the different types of dysarthria that may result from cerebral palsy in adult patients ",
+                "bert_score": 0.9048154354095459
+            },
+            {
+                "qid": "527433003",
+                "query": "Which types of dysarthria are most prevalent among cerebral palsy patients in a clinical setting ",
+                "bert_score": 0.9039313197135925
+            },
+            {
+                "qid": "527433004",
+                "query": "What are the various types of dysarthria that can be associated with cerebral palsy in individuals with mild to severe motor impairments ",
+                "bert_score": 0.8958299160003662
+            }
+        ]
+    },
+    "1037798": {
+        "query": "who is robert gray",
+        "specific_queries": [
+            {
+                "qid": "1037798002",
+                "query": "Who is Robert Gray when discussing the early explorers of the Pacific Northwest ",
+                "bert_score": 0.8896800875663757
+            },
+            {
+                "qid": "1037798000",
+                "query": "Who is Robert Gray in the context of 18th century Scottish poetry ",
+                "bert_score": 0.8837043642997742
+            },
+            {
+                "qid": "1037798003",
+                "query": "In the realm of American maritime history, who is Robert Gray ",
+                "bert_score": 0.876570999622345
+            },
+            {
+                "qid": "1037798004",
+                "query": "While studying the Boston Tea Party, who is Robert Gray as mentioned in the historical records ",
+                "bert_score": 0.8620647192001343
+            },
+            {
+                "qid": "1037798001",
+                "query": "I m reading about the voyage of the Columbia Rediviva  who is Robert Gray in this context ",
+                "bert_score": 0.8555543422698975
+            }
+        ]
+    },
+    "915593": {
+        "query": "what types of food can you cook sous vide",
+        "specific_queries": [
+            {
+                "qid": "915593002",
+                "query": "What types of food can you cook sous vide for a vegetarian diet ",
+                "bert_score": 0.9764084219932556
+            },
+            {
+                "qid": "915593001",
+                "query": "What types of food can you cook sous vide in a professional restaurant kitchen ",
+                "bert_score": 0.9715392589569092
+            },
+            {
+                "qid": "915593000",
+                "query": "What types of food can you cook sous vide for a backyard barbecue party ",
+                "bert_score": 0.9664413332939148
+            },
+            {
+                "qid": "915593003",
+                "query": "What types of food can you cook sous vide during a camping trip with limited equipment ",
+                "bert_score": 0.9596221446990967
+            },
+            {
+                "qid": "915593004",
+                "query": "What types of food can you cook sous vide for a large family gathering over the holidays ",
+                "bert_score": 0.9561528563499451
+            }
+        ]
+    },
+    "264014": {
+        "query": "how long is life cycle of flea",
+        "specific_queries": [
+            {
+                "qid": "264014000",
+                "query": "How long is the life cycle of a flea in a typical household environment ",
+                "bert_score": 0.9559569358825684
+            },
+            {
+                "qid": "264014004",
+                "query": "How long is the life cycle of a flea when it is infesting a farm or rural setting with livestock ",
+                "bert_score": 0.9241933226585388
+            },
+            {
+                "qid": "264014001",
+                "query": "What is the duration of a flea s life cycle in outdoor conditions, such as in a garden ",
+                "bert_score": 0.9113208651542664
+            },
+            {
+                "qid": "264014002",
+                "query": "How does the life cycle length of a flea vary in different climates, like tropical versus temperate regions ",
+                "bert_score": 0.9057008624076843
+            },
+            {
+                "qid": "264014003",
+                "query": "Can you describe the life cycle stages and their durations for fleas found on domestic pets ",
+                "bert_score": 0.8865665197372437
+            }
+        ]
+    },
+    "1121402": {
+        "query": "what can contour plowing reduce",
+        "specific_queries": [
+            {
+                "qid": "1121402002",
+                "query": "In sustainable agriculture practices, what negative environmental impacts can contour plowing reduce on farmland ",
+                "bert_score": 0.9099355340003967
+            },
+            {
+                "qid": "1121402000",
+                "query": "In hilly regions, what types of soil erosion can contour plowing reduce during heavy rainfall ",
+                "bert_score": 0.9091302156448364
+            },
+            {
+                "qid": "1121402004",
+                "query": "In regions with steep slopes, what kinds of runoff issues can contour plowing reduce to enhance soil fertility ",
+                "bert_score": 0.908519983291626
+            },
+            {
+                "qid": "1121402001",
+                "query": "For farmers in drought prone areas, what kind of water loss can contour plowing reduce during the dry season ",
+                "bert_score": 0.9058001637458801
+            },
+            {
+                "qid": "1121402003",
+                "query": "For small scale farmers in developing countries, what production costs can contour plowing reduce by improving soil moisture retention ",
+                "bert_score": 0.9042038321495056
+            }
+        ]
+    },
+    "962179": {
+        "query": "when was the salvation army founded",
+        "specific_queries": [
+            {
+                "qid": "962179000",
+                "query": "When was the Salvation Army founded in the United Kingdom ",
+                "bert_score": 0.9443419575691223
+            },
+            {
+                "qid": "962179003",
+                "query": "When was the Salvation Army first established by William Booth ",
+                "bert_score": 0.9320842027664185
+            },
+            {
+                "qid": "962179004",
+                "query": "In which year was the Salvation Army founded to provide charitable services ",
+                "bert_score": 0.8970375657081604
+            },
+            {
+                "qid": "962179001",
+                "query": "Can you tell me the year the Salvation Army was founded as a Christian organization ",
+                "bert_score": 0.8865111470222473
+            },
+            {
+                "qid": "962179002",
+                "query": "I m curious to know the founding date of the Salvation Army in London ",
+                "bert_score": 0.8808740973472595
+            }
+        ]
+    },
+    "1117099": {
+        "query": "what is a active margin",
+        "specific_queries": [
+            {
+                "qid": "1117099001",
+                "query": "Can you explain what an active margin is during a discussion on continental drift ",
+                "bert_score": 0.8733618855476379
+            },
+            {
+                "qid": "1117099000",
+                "query": "In the context of plate tectonics, what is an active margin ",
+                "bert_score": 0.8628063201904297
+            },
+            {
+                "qid": "1117099004",
+                "query": "In a lecture about earthquakes and volcanoes, what is an active margin as it relates to these phenomena ",
+                "bert_score": 0.8558793663978577
+            },
+            {
+                "qid": "1117099002",
+                "query": "While studying for a geology exam, what definition should I know for an active margin ",
+                "bert_score": 0.8438788652420044
+            },
+            {
+                "qid": "1117099003",
+                "query": "When exploring the Pacific Ring of Fire, how would you describe an active margin ",
+                "bert_score": 0.8430185317993164
+            }
+        ]
+    },
+    "148538": {
+        "query": "difference between rn and bsn",
+        "specific_queries": [
+            {
+                "qid": "148538000",
+                "query": "What is the difference between an RN and a BSN for nursing students in New York ",
+                "bert_score": 0.8661704659461975
+            },
+            {
+                "qid": "148538004",
+                "query": "What is the difference between an RN and a BSN for nurses working in pediatric care in Texas ",
+                "bert_score": 0.8617151975631714
+            },
+            {
+                "qid": "148538003",
+                "query": "How does the difference between an RN and a BSN affect the salary and job responsibilities in a clinical setting ",
+                "bert_score": 0.8558256030082703
+            },
+            {
+                "qid": "148538002",
+                "query": "What are the key differences between an RN and a BSN degree when applying for nursing jobs in California ",
+                "bert_score": 0.8555110692977905
+            },
+            {
+                "qid": "148538001",
+                "query": "Can you explain the difference between an RN and a BSN in terms of career advancement opportunities in hospitals ",
+                "bert_score": 0.8514581918716431
+            }
+        ]
+    },
+    "451602": {
+        "query": "medicare s definition of mechanical ventilation",
+        "specific_queries": [
+            {
+                "qid": "451602000",
+                "query": "What is Medicare s definition of mechanical ventilation for patients in intensive care units  ICUs  in the United States ",
+                "bert_score": 0.8773145079612732
+            },
+            {
+                "qid": "451602002",
+                "query": "Can you provide Medicare s definition of mechanical ventilation as it applies to COVID 19 patients in hospitals ",
+                "bert_score": 0.8728784918785095
+            },
+            {
+                "qid": "451602004",
+                "query": "How does Medicare s definition of mechanical ventilation differ for emergency room settings versus long term acute care hospitals ",
+                "bert_score": 0.870853841304779
+            },
+            {
+                "qid": "451602003",
+                "query": "What criteria does Medicare use to define mechanical ventilation for home healthcare services ",
+                "bert_score": 0.8636719584465027
+            },
+            {
+                "qid": "451602001",
+                "query": "How does Medicare define mechanical ventilation for reimbursement purposes in skilled nursing facilities ",
+                "bert_score": 0.8617841601371765
+            }
+        ]
+    },
+    "359349": {
+        "query": "how to find the midsegment of a trapezoid",
+        "specific_queries": [
+            {
+                "qid": "359349000",
+                "query": "How to find the midsegment of a trapezoid when given only the lengths of the bases and the height in a classroom setting ",
+                "bert_score": 0.934870719909668
+            },
+            {
+                "qid": "359349003",
+                "query": "What are the steps to find the midsegment of a trapezoid when you have a protractor and ruler at home for a homework assignment ",
+                "bert_score": 0.9243263006210327
+            },
+            {
+                "qid": "359349004",
+                "query": "How can you determine the midsegment of a trapezoid when the trapezoid is drawn on graph paper during a science fair project ",
+                "bert_score": 0.9191105961799622
+            },
+            {
+                "qid": "359349001",
+                "query": "How do you locate the midsegment of a trapezoid when the vertices are plotted on a coordinate plane during a math competition ",
+                "bert_score": 0.9125202298164368
+            },
+            {
+                "qid": "359349002",
+                "query": "Can you explain how to find the midsegment of a trapezoid when the trapezoid is isosceles and you are preparing for a geometry exam ",
+                "bert_score": 0.9122070670127869
+            }
+        ]
+    },
+    "1115776": {
+        "query": "what is an aml surveillance analyst",
+        "specific_queries": [
+            {
+                "qid": "1115776000",
+                "query": "In a financial institution in New York, what is the role of an AML surveillance analyst ",
+                "bert_score": 0.8868488669395447
+            },
+            {
+                "qid": "1115776003",
+                "query": "In a small, regional credit union, what are the daily tasks of an AML surveillance analyst ",
+                "bert_score": 0.8781952857971191
+            },
+            {
+                "qid": "1115776001",
+                "query": "For a fintech company processing cryptocurrency transactions, what are the responsibilities of an AML surveillance analyst ",
+                "bert_score": 0.8732517957687378
+            },
+            {
+                "qid": "1115776002",
+                "query": "Within the context of a global bank, how does an AML surveillance analyst contribute to regulatory compliance ",
+                "bert_score": 0.8719407916069031
+            },
+            {
+                "qid": "1115776004",
+                "query": "During a regulatory audit, what specific functions does an AML surveillance analyst perform to ensure anti money laundering measures are effective ",
+                "bert_score": 0.8584702610969543
+            }
+        ]
+    },
+    "1112341": {
+        "query": "what is the daily life of thai people",
+        "specific_queries": [
+            {
+                "qid": "1112341000",
+                "query": "What is the daily life of Thai people like in bustling Bangkok ",
+                "bert_score": 0.9505417346954346
+            },
+            {
+                "qid": "1112341002",
+                "query": "What is the daily life of Thai people during the Songkran festival ",
+                "bert_score": 0.9498123526573181
+            },
+            {
+                "qid": "1112341003",
+                "query": "How has the daily life of Thai people changed due to modern technology ",
+                "bert_score": 0.9346417188644409
+            },
+            {
+                "qid": "1112341004",
+                "query": "What is the daily life of Thai people like in coastal regions such as Phuket ",
+                "bert_score": 0.9315323829650879
+            },
+            {
+                "qid": "1112341001",
+                "query": "How does the daily life of Thai people in rural areas differ from urban life ",
+                "bert_score": 0.9273383617401123
+            }
+        ]
+    },
+    "131843": {
+        "query": "definition of a sigmet",
+        "specific_queries": [
+            {
+                "qid": "131843000",
+                "query": "What is the definition of a SIGMET specifically for aviation purposes in the United States ",
+                "bert_score": 0.8838299512863159
+            },
+            {
+                "qid": "131843001",
+                "query": "Could you explain the definition of a SIGMET in the context of international air travel ",
+                "bert_score": 0.883246123790741
+            },
+            {
+                "qid": "131843003",
+                "query": "What is the definition of a SIGMET when considering meteorological warnings for pilots ",
+                "bert_score": 0.8831942081451416
+            },
+            {
+                "qid": "131843002",
+                "query": "I need the definition of a SIGMET as it applies to weather conditions in Europe ",
+                "bert_score": 0.8803966045379639
+            },
+            {
+                "qid": "131843004",
+                "query": "Can you provide the definition of a SIGMET that is relevant to flight safety during severe weather events ",
+                "bert_score": 0.8676165342330933
+            }
+        ]
+    },
+    "104861": {
+        "query": "cost of interior concrete flooring",
+        "specific_queries": [
+            {
+                "qid": "104861003",
+                "query": "What is the typical cost range for stained interior concrete flooring in a residential kitchen in Seattle ",
+                "bert_score": 0.9034943580627441
+            },
+            {
+                "qid": "104861001",
+                "query": "How much does it cost to upgrade to polished interior concrete flooring for a basement in Chicago ",
+                "bert_score": 0.8936125636100769
+            },
+            {
+                "qid": "104861002",
+                "query": "Can you estimate the cost of interior concrete flooring for a commercial space of 3,000 square feet in New York City ",
+                "bert_score": 0.8922514319419861
+            },
+            {
+                "qid": "104861000",
+                "query": "What is the average cost of installing interior concrete flooring in a 1,500 square foot home in Los Angeles ",
+                "bert_score": 0.8908089995384216
+            },
+            {
+                "qid": "104861004",
+                "query": "How does the cost of interior concrete flooring compare to hardwood flooring for a 2,000 square foot house in Austin, Texas ",
+                "bert_score": 0.8903231024742126
+            }
+        ]
+    },
+    "833860": {
+        "query": "what is the most popular food in switzerland",
+        "specific_queries": [
+            {
+                "qid": "833860002",
+                "query": "What is the most popular street food in Geneva, Switzerland ",
+                "bert_score": 0.9562367796897888
+            },
+            {
+                "qid": "833860000",
+                "query": "What is the most popular food in the Swiss Alps for tourists to try ",
+                "bert_score": 0.9420088529586792
+            },
+            {
+                "qid": "833860003",
+                "query": "For breakfast, what is the most popular food in Switzerland ",
+                "bert_score": 0.9409884214401245
+            },
+            {
+                "qid": "833860001",
+                "query": "During Christmas, what is the most popular food in Switzerland ",
+                "bert_score": 0.9400580525398254
+            },
+            {
+                "qid": "833860004",
+                "query": "Among locals, what is the most popular food in the countryside of Switzerland ",
+                "bert_score": 0.935386598110199
+            }
+        ]
+    },
+    "207786": {
+        "query": "how are some sharks warm blooded",
+        "specific_queries": [
+            {
+                "qid": "207786000",
+                "query": "How do some sharks maintain warm blood while swimming in the cold waters of the Arctic ",
+                "bert_score": 0.9153566956520081
+            },
+            {
+                "qid": "207786002",
+                "query": "In comparison to other fish, how are some sharks capable of being warm blooded while inhabiting the temperate seas of the Pacific Ocean ",
+                "bert_score": 0.9058727025985718
+            },
+            {
+                "qid": "207786004",
+                "query": "In the vast and frigid waters of the Southern Ocean, how have some sharks evolved to be warm blooded unlike their cold blooded counterparts ",
+                "bert_score": 0.8979507088661194
+            },
+            {
+                "qid": "207786003",
+                "query": "While hunting in chilly nighttime waters, how do some sharks regulate their body temperature to stay warm blooded ",
+                "bert_score": 0.8908309936523438
+            },
+            {
+                "qid": "207786001",
+                "query": "During deep sea dives, how are some sharks able to keep their blood warm despite the extreme pressures and low temperatures ",
+                "bert_score": 0.8856195211410522
+            }
+        ]
+    },
+    "1114819": {
+        "query": "what is durable medical equipment consist of",
+        "specific_queries": [
+            {
+                "qid": "1114819000",
+                "query": "  In a home healthcare setting  , what does durable medical equipment typically consist of ",
+                "bert_score": 0.9053505063056946
+            },
+            {
+                "qid": "1114819002",
+                "query": "  According to Medicare guidelines  , what does durable medical equipment consist of ",
+                "bert_score": 0.9006361961364746
+            },
+            {
+                "qid": "1114819003",
+                "query": "  In a nursing home context  , what are the components of durable medical equipment ",
+                "bert_score": 0.8860673904418945
+            },
+            {
+                "qid": "1114819004",
+                "query": "  For a individual with mobility challenges  , what kind of devices are considered durable medical equipment ",
+                "bert_score": 0.8777847290039062
+            },
+            {
+                "qid": "1114819001",
+                "query": "  For a patient recovering from surgery  , what kind of items make up durable medical equipment ",
+                "bert_score": 0.874879777431488
+            }
+        ]
+    },
+    "183378": {
+        "query": "exons definition biology",
+        "specific_queries": [
+            {
+                "qid": "183378000",
+                "query": "What is the definition of exons in molecular biology for a university genetics course ",
+                "bert_score": 0.8648343682289124
+            },
+            {
+                "qid": "183378002",
+                "query": "How would you define exons in the field of biology during a high school science class ",
+                "bert_score": 0.8525221347808838
+            },
+            {
+                "qid": "183378003",
+                "query": "What is the biological definition of exons when discussing DNA splicing in a laboratory setting ",
+                "bert_score": 0.8520799279212952
+            },
+            {
+                "qid": "183378004",
+                "query": "Could you provide the definition of exons in biology as it relates to the study of genomics for a conference presentation ",
+                "bert_score": 0.8507131934165955
+            },
+            {
+                "qid": "183378001",
+                "query": "Can you explain the meaning of exons in the context of eukaryotic gene structure for a research paper ",
+                "bert_score": 0.8287780284881592
+            }
+        ]
+    },
+    "1106007": {
+        "query": "define visceral",
+        "specific_queries": [
+            {
+                "qid": "1106007003",
+                "query": "What is the definition of  visceral  when used to describe the raw and immediate impact of a powerful piece of art ",
+                "bert_score": 0.8310166597366333
+            },
+            {
+                "qid": "1106007000",
+                "query": "What does the term  visceral  mean in the context of describing emotional reactions ",
+                "bert_score": 0.8308134078979492
+            },
+            {
+                "qid": "1106007002",
+                "query": "Can you explain the meaning of  visceral  as it relates to the gut feelings one might experience during a high stakes situation ",
+                "bert_score": 0.830217182636261
+            },
+            {
+                "qid": "1106007004",
+                "query": "How do medical professionals define  visceral  in the context of internal organs and bodily functions ",
+                "bert_score": 0.8287294507026672
+            },
+            {
+                "qid": "1106007001",
+                "query": "How would you define  visceral  when discussing the physical sensations associated with intense fear ",
+                "bert_score": 0.820988118648529
+            }
+        ]
+    },
+    "1124210": {
+        "query": "tracheids are part of",
+        "specific_queries": [
+            {
+                "qid": "1124210000",
+                "query": "In the context of plant anatomy, tracheids are part of what specific structure ",
+                "bert_score": 0.8456225395202637
+            },
+            {
+                "qid": "1124210002",
+                "query": "In conifers, tracheids are part of which essential system for water transport ",
+                "bert_score": 0.8434296250343323
+            },
+            {
+                "qid": "1124210001",
+                "query": "When studying the xylem of vascular plants, tracheids are part of which component ",
+                "bert_score": 0.8417222499847412
+            },
+            {
+                "qid": "1124210003",
+                "query": "During a botany lab focusing on woody plants, tracheids are part of which tissue ",
+                "bert_score": 0.8386422991752625
+            },
+            {
+                "qid": "1124210004",
+                "query": "In the evolution of early land plants, tracheids are part of which development that facilitated upright growth ",
+                "bert_score": 0.838377833366394
+            }
+        ]
+    },
+    "490595": {
+        "query": "rsa definition key",
+        "specific_queries": [
+            {
+                "qid": "490595003",
+                "query": "What is the definition of an RSA key when implementing SSL TLS protocols for web server security ",
+                "bert_score": 0.8369860649108887
+            },
+            {
+                "qid": "490595001",
+                "query": "Can you explain the definition of an RSA key in the context of encrypting data for secure online transactions ",
+                "bert_score": 0.8334888219833374
+            },
+            {
+                "qid": "490595000",
+                "query": "What is the RSA key definition used in cryptographic algorithms for secure communications ",
+                "bert_score": 0.8334009647369385
+            },
+            {
+                "qid": "490595004",
+                "query": "Could you provide the definition of an RSA key as it pertains to digital signatures in software distribution ",
+                "bert_score": 0.8304339647293091
+            },
+            {
+                "qid": "490595002",
+                "query": "How is an RSA key defined when setting up a public key infrastructure  PKI  for a corporate network ",
+                "bert_score": 0.818081796169281
+            }
+        ]
+    },
+    "1103812": {
+        "query": "who formed the commonwealth of independent states",
+        "specific_queries": [
+            {
+                "qid": "1103812000",
+                "query": "Which leaders were instrumental in forming the Commonwealth of Independent States after the dissolution of the Soviet Union ",
+                "bert_score": 0.9012529850006104
+            },
+            {
+                "qid": "1103812003",
+                "query": "Who were the founding members that came together to form the Commonwealth of Independent States ",
+                "bert_score": 0.9010429382324219
+            },
+            {
+                "qid": "1103812001",
+                "query": "In the early 1990s, who initiated the creation of the Commonwealth of Independent States ",
+                "bert_score": 0.893042802810669
+            },
+            {
+                "qid": "1103812002",
+                "query": "During the political transitions in Eastern Europe, who played a key role in establishing the Commonwealth of Independent States ",
+                "bert_score": 0.888360321521759
+            },
+            {
+                "qid": "1103812004",
+                "query": "In the aftermath of the Soviet Union s collapse, which countries and their representatives formed the Commonwealth of Independent States ",
+                "bert_score": 0.887818455696106
+            }
+        ]
+    },
+    "87181": {
+        "query": "causes of left ventricular hypertrophy",
+        "specific_queries": [
+            {
+                "qid": "87181000",
+                "query": "What are the primary causes of left ventricular hypertrophy in patients with high blood pressure ",
+                "bert_score": 0.9261185526847839
+            },
+            {
+                "qid": "87181002",
+                "query": "What are the underlying causes of left ventricular hypertrophy in elderly individuals over the age of 65 ",
+                "bert_score": 0.9165734648704529
+            },
+            {
+                "qid": "87181004",
+                "query": "What are the known causes of left ventricular hypertrophy in individuals with a family history of heart disease ",
+                "bert_score": 0.9147214293479919
+            },
+            {
+                "qid": "87181001",
+                "query": "Can you list the common causes of left ventricular hypertrophy in athletes who engage in endurance training ",
+                "bert_score": 0.9103017449378967
+            },
+            {
+                "qid": "87181003",
+                "query": "What are the potential causes of left ventricular hypertrophy in patients who have been diagnosed with aortic stenosis ",
+                "bert_score": 0.9100017547607422
+            }
+        ]
+    },
+    "443396": {
+        "query": "lps laws definition",
+        "specific_queries": [
+            {
+                "qid": "443396000",
+                "query": "What is the definition of lps laws in the context of environmental protection in California ",
+                "bert_score": 0.8969281911849976
+            },
+            {
+                "qid": "443396002",
+                "query": "I need to understand the definition of lps laws for marine ecosystems in the European Union ",
+                "bert_score": 0.8896874189376831
+            },
+            {
+                "qid": "443396001",
+                "query": "Can you explain the definition of lps laws as they apply to wildlife conservation in Australia ",
+                "bert_score": 0.8893992900848389
+            },
+            {
+                "qid": "443396004",
+                "query": "Could you provide the definition of lps laws in relation to agricultural practices in India ",
+                "bert_score": 0.8884101510047913
+            },
+            {
+                "qid": "443396003",
+                "query": "What is the definition of lps laws when it comes to land use planning in Canada ",
+                "bert_score": 0.8852485418319702
+            }
+        ]
+    },
+    "1121709": {
+        "query": "what are the three percenters",
+        "specific_queries": [
+            {
+                "qid": "1121709000",
+                "query": "In the context of American politics, what are the Three Percenters ",
+                "bert_score": 0.904572069644928
+            },
+            {
+                "qid": "1121709002",
+                "query": "In relation to the gun rights movement, what are the Three Percenters ",
+                "bert_score": 0.8968643546104431
+            },
+            {
+                "qid": "1121709001",
+                "query": "When discussing militia groups in the United States, what are the Three Percenters ",
+                "bert_score": 0.892766535282135
+            },
+            {
+                "qid": "1121709004",
+                "query": "In comparison to other far right groups, what are the Three Percenters and what do they stand for ",
+                "bert_score": 0.8802171349525452
+            },
+            {
+                "qid": "1121709003",
+                "query": "During the January 6th Capitol riot investigations, what role did the Three Percenters play ",
+                "bert_score": 0.8725188374519348
+            }
+        ]
+    },
+    "87452": {
+        "query": "causes of military suicide",
+        "specific_queries": [
+            {
+                "qid": "87452002",
+                "query": "What factors contribute to the high rates of military suicide in the Canadian Armed Forces ",
+                "bert_score": 0.90082186460495
+            },
+            {
+                "qid": "87452003",
+                "query": "What are the most common causes of military suicide among female service members ",
+                "bert_score": 0.8979552388191223
+            },
+            {
+                "qid": "87452004",
+                "query": "How do deployment frequency and length impact the causes of military suicide in the British Army ",
+                "bert_score": 0.8959407806396484
+            },
+            {
+                "qid": "87452000",
+                "query": "What are the primary causes of military suicide among active duty soldiers in the United States ",
+                "bert_score": 0.8890242576599121
+            },
+            {
+                "qid": "87452001",
+                "query": "Can you identify the leading causes of military suicide in veterans who have served in combat zones ",
+                "bert_score": 0.8888093829154968
+            }
+        ]
+    },
+    "855410": {
+        "query": "what is theraderm used for",
+        "specific_queries": [
+            {
+                "qid": "855410000",
+                "query": "What is Theraderm typically used for in dermatological practices ",
+                "bert_score": 0.936763346195221
+            },
+            {
+                "qid": "855410002",
+                "query": "What is Theraderm used for when prescribed by a healthcare provider ",
+                "bert_score": 0.9335335493087769
+            },
+            {
+                "qid": "855410004",
+                "query": "What is Theraderm used for to improve skin health during winter ",
+                "bert_score": 0.931221067905426
+            },
+            {
+                "qid": "855410003",
+                "query": "In the context of anti aging treatments, what is Theraderm used for ",
+                "bert_score": 0.9157371520996094
+            },
+            {
+                "qid": "855410001",
+                "query": "In a skincare routine, what is Theraderm used for ",
+                "bert_score": 0.9126761555671692
+            }
+        ]
+    },
+    "1114646": {
+        "query": "what is famvir prescribed for",
+        "specific_queries": [
+            {
+                "qid": "1114646000",
+                "query": "What is Famvir typically prescribed for in the United States ",
+                "bert_score": 0.9384711384773254
+            },
+            {
+                "qid": "1114646004",
+                "query": "In emergency room settings, what is Famvir prescribed for ",
+                "bert_score": 0.9141407012939453
+            },
+            {
+                "qid": "1114646003",
+                "query": "What is Famvir commonly prescribed for in cases of patients with recurring health issues ",
+                "bert_score": 0.90275639295578
+            },
+            {
+                "qid": "1114646002",
+                "query": "For what types of infections is Famvir prescribed in Australia ",
+                "bert_score": 0.8925977945327759
+            },
+            {
+                "qid": "1114646001",
+                "query": "Under what conditions would a doctor in Canada prescribe Famvir ",
+                "bert_score": 0.8492002487182617
+            }
+        ]
+    },
+    "19335": {
+        "query": "anthropological definition of environment",
+        "specific_queries": [
+            {
+                "qid": "19335000",
+                "query": "What is the anthropological definition of environment as understood by indigenous communities in the Amazon rainforest ",
+                "bert_score": 0.8974657654762268
+            },
+            {
+                "qid": "19335003",
+                "query": "What is the anthropological definition of environment in the context of agricultural societies in rural India ",
+                "bert_score": 0.8955115675926208
+            },
+            {
+                "qid": "19335002",
+                "query": "Can you explain the anthropological definition of environment as it relates to nomadic cultures in the Saharan desert ",
+                "bert_score": 0.8850537538528442
+            },
+            {
+                "qid": "19335001",
+                "query": "How do urban anthropologists define environment in the context of densely populated cities like Tokyo ",
+                "bert_score": 0.8697938323020935
+            },
+            {
+                "qid": "19335004",
+                "query": "How do polar anthropologists define environment when studying Inuit communities in the Arctic ",
+                "bert_score": 0.8662123680114746
+            }
+        ]
+    },
+    "47923": {
+        "query": "axon terminals or synaptic knob definition",
+        "specific_queries": [
+            {
+                "qid": "47923003",
+                "query": "What is the definition of axon terminals or synaptic knobs when studying the structure of neurons in a laboratory setting ",
+                "bert_score": 0.8847799897193909
+            },
+            {
+                "qid": "47923001",
+                "query": "Can you explain the definition of axon terminals or synaptic knobs as they function in the peripheral nervous system ",
+                "bert_score": 0.8836399912834167
+            },
+            {
+                "qid": "47923000",
+                "query": "What is the definition of axon terminals or synaptic knobs in the context of neuronal communication within the brain ",
+                "bert_score": 0.8822377324104309
+            },
+            {
+                "qid": "47923002",
+                "query": "How are axon terminals or synaptic knobs defined in the process of neurotransmission during a typical synaptic event ",
+                "bert_score": 0.8754787445068359
+            },
+            {
+                "qid": "47923004",
+                "query": "Could you provide the definition of axon terminals or synaptic knobs as they relate to the pathology of neurodegenerative diseases ",
+                "bert_score": 0.8695633411407471
+            }
+        ]
+    },
+    "405717": {
+        "query": "is cdg airport in main paris",
+        "specific_queries": [
+            {
+                "qid": "405717000",
+                "query": "If I m staying in the city center, is CDG airport easily accessible from main Paris ",
+                "bert_score": 0.8825510144233704
+            },
+            {
+                "qid": "405717002",
+                "query": "For a first time visitor, is CDG airport close to the main attractions in Paris ",
+                "bert_score": 0.8770605325698853
+            },
+            {
+                "qid": "405717003",
+                "query": "In terms of public transportation, is CDG airport well connected to main Paris ",
+                "bert_score": 0.8741786479949951
+            },
+            {
+                "qid": "405717001",
+                "query": "Before my early morning flight, I need to know if CDG airport is located within main Paris ",
+                "bert_score": 0.8732680082321167
+            },
+            {
+                "qid": "405717004",
+                "query": "If I m planning a layover, is CDG airport situated in main Paris for easy sightseeing ",
+                "bert_score": 0.8702110052108765
+            }
+        ]
+    },
+    "182539": {
+        "query": "example of monotonic function",
+        "specific_queries": [
+            {
+                "qid": "182539000",
+                "query": "Can you provide an example of a monotonic function in calculus ",
+                "bert_score": 0.91080242395401
+            },
+            {
+                "qid": "182539004",
+                "query": "What is an example of a monotonic function that appears in computational algorithms ",
+                "bert_score": 0.9104355573654175
+            },
+            {
+                "qid": "182539001",
+                "query": "What is an example of a monotonic function in the context of discrete mathematics ",
+                "bert_score": 0.9079793691635132
+            },
+            {
+                "qid": "182539002",
+                "query": "Could you give an example of a monotonic function used in financial modeling ",
+                "bert_score": 0.9074844121932983
+            },
+            {
+                "qid": "182539003",
+                "query": "Can you illustrate an example of a monotonic function in the analysis of physical phenomena ",
+                "bert_score": 0.903655469417572
+            }
+        ]
+    },
+    "1113437": {
+        "query": "what is physical description of spruce",
+        "specific_queries": [
+            {
+                "qid": "1113437000",
+                "query": "What is the physical description of a spruce tree found in the forests of Canada ",
+                "bert_score": 0.9435095191001892
+            },
+            {
+                "qid": "1113437002",
+                "query": "What is the physical description of a mature spruce tree during winter in Alaska ",
+                "bert_score": 0.9404239654541016
+            },
+            {
+                "qid": "1113437004",
+                "query": "What are the key physical features of a spruce tree located in a high altitude mountainous region ",
+                "bert_score": 0.9144369959831238
+            },
+            {
+                "qid": "1113437001",
+                "query": "Can you provide a detailed physical description of a spruce sapling in a nursery setting ",
+                "bert_score": 0.9032284617424011
+            },
+            {
+                "qid": "1113437003",
+                "query": "How would you describe the physical characteristics of a spruce tree growing in a residential backyard ",
+                "bert_score": 0.8961637020111084
+            }
+        ]
+    },
+    "1129237": {
+        "query": "hydrogen is a liquid below what temperature",
+        "specific_queries": [
+            {
+                "qid": "1129237001",
+                "query": "Below what temperature is hydrogen a liquid when stored in a laboratory setting ",
+                "bert_score": 0.8914764523506165
+            },
+            {
+                "qid": "1129237003",
+                "query": "What is the temperature below which hydrogen is a liquid in space exploration applications ",
+                "bert_score": 0.8825414776802063
+            },
+            {
+                "qid": "1129237000",
+                "query": "At what temperature does hydrogen become a liquid in standard atmospheric pressure conditions ",
+                "bert_score": 0.8812147974967957
+            },
+            {
+                "qid": "1129237002",
+                "query": "In the context of cryogenic storage, at what temperature does hydrogen transition to a liquid state ",
+                "bert_score": 0.8628037571907043
+            },
+            {
+                "qid": "1129237004",
+                "query": "For industrial processes, at what temperature does hydrogen need to be cooled to in order to exist as a liquid ",
+                "bert_score": 0.8587976098060608
+            }
+        ]
+    },
+    "146187": {
+        "query": "difference between a mcdouble and a double cheeseburger",
+        "specific_queries": [
+            {
+                "qid": "146187000",
+                "query": "What is the difference between a McDouble and a Double Cheeseburger at a McDonald s in New York City ",
+                "bert_score": 0.9118162989616394
+            },
+            {
+                "qid": "146187002",
+                "query": "What sets a McDouble apart from a Double Cheeseburger at a McDonald s in London ",
+                "bert_score": 0.9020134806632996
+            },
+            {
+                "qid": "146187003",
+                "query": "During McDonald s breakfast hours, what is the difference between a McDouble and a Double Cheeseburger ",
+                "bert_score": 0.9006131291389465
+            },
+            {
+                "qid": "146187001",
+                "query": "Can you explain the difference between a McDouble and a Double Cheeseburger when ordering from the McDonald s drive thru ",
+                "bert_score": 0.8944740295410156
+            },
+            {
+                "qid": "146187004",
+                "query": "How does a McDouble differ from a Double Cheeseburger when using the McDonald s mobile app to order in Sydney ",
+                "bert_score": 0.8884670734405518
+            }
+        ]
+    }
+}

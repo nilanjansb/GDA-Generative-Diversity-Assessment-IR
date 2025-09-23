@@ -1,0 +1,517 @@
+,qid,docno,query,rank,score
+0,156493,8182161,do goldfish grow,0,120.0
+1,156493,6139386,do goldfish grow,1,60.0
+2,156493,2259179,do goldfish grow,2,40.0
+3,156493,2154542,do goldfish grow,3,30.0
+4,156493,3288601,do goldfish grow,4,24.0
+5,156493,6139382,do goldfish grow,5,20.0
+6,156493,8725862,do goldfish grow,6,17.142857142857142
+7,156493,349638,do goldfish grow,7,15.0
+8,156493,750106,do goldfish grow,8,13.333333333333334
+9,156493,8393766,do goldfish grow,9,12.0
+10,156493,8182165,do goldfish grow,10,10.909090909090908
+11,156493,4588174,do goldfish grow,11,10.0
+12,1110199,3838645,what is wifi vs bluetooth,0,120.0
+13,1110199,554521,what is wifi vs bluetooth,1,60.0
+14,1110199,5172688,what is wifi vs bluetooth,2,40.0
+15,1110199,7362002,what is wifi vs bluetooth,3,30.0
+16,1110199,1890814,what is wifi vs bluetooth,4,24.0
+17,1110199,4438812,what is wifi vs bluetooth,5,20.0
+18,1110199,2992958,what is wifi vs bluetooth,6,17.142857142857142
+19,1110199,8160520,what is wifi vs bluetooth,7,15.0
+20,1110199,8471894,what is wifi vs bluetooth,8,13.333333333333334
+21,1110199,8160524,what is wifi vs bluetooth,9,12.0
+22,1110199,6014988,what is wifi vs bluetooth,10,10.909090909090908
+23,1110199,4655422,what is wifi vs bluetooth,11,10.0
+24,1063750,4788295,why did the us volunterilay enter ww1,0,120.0
+25,1063750,2997653,why did the us volunterilay enter ww1,1,60.0
+26,1063750,4588654,why did the us volunterilay enter ww1,2,40.0
+27,1063750,8821737,why did the us volunterilay enter ww1,3,30.0
+28,1063750,7590035,why did the us volunterilay enter ww1,4,24.0
+29,1063750,5423929,why did the us volunterilay enter ww1,5,20.0
+30,1063750,8751544,why did the us volunterilay enter ww1,6,17.142857142857142
+31,1063750,7899909,why did the us volunterilay enter ww1,7,15.0
+32,1063750,2572211,why did the us volunterilay enter ww1,8,13.333333333333334
+33,1063750,7861215,why did the us volunterilay enter ww1,9,12.0
+34,1063750,45592,why did the us volunterilay enter ww1,10,10.909090909090908
+35,1063750,3259889,why did the us volunterilay enter ww1,11,10.0
+36,130510,1494936,definition declaratory judgment,0,120.0
+37,130510,7125239,definition declaratory judgment,1,60.0
+38,130510,7479905,definition declaratory judgment,2,40.0
+39,130510,7001680,definition declaratory judgment,3,30.0
+40,130510,7203252,definition declaratory judgment,4,24.0
+41,130510,968553,definition declaratory judgment,5,20.0
+42,130510,8612909,definition declaratory judgment,6,17.142857142857142
+43,130510,8612903,definition declaratory judgment,7,15.0
+44,130510,799647,definition declaratory judgment,8,13.333333333333334
+45,130510,7501563,definition declaratory judgment,9,12.0
+46,130510,4928426,definition declaratory judgment,10,10.909090909090908
+47,130510,5981362,definition declaratory judgment,11,10.0
+48,489204,1479542,right pelvic pain causes,0,120.0
+49,489204,1051498,right pelvic pain causes,1,60.0
+50,489204,949266,right pelvic pain causes,2,40.0
+51,489204,615107,right pelvic pain causes,3,30.0
+52,489204,7660249,right pelvic pain causes,4,24.0
+53,489204,2899361,right pelvic pain causes,5,20.0
+54,489204,7001167,right pelvic pain causes,6,17.142857142857142
+55,489204,3250893,right pelvic pain causes,7,15.0
+56,489204,1583284,right pelvic pain causes,8,13.333333333333334
+57,489204,6844752,right pelvic pain causes,9,12.0
+58,489204,5267698,right pelvic pain causes,10,10.909090909090908
+59,489204,2145955,right pelvic pain causes,11,10.0
+60,573724,2417985,what are the social determinants of health,0,120.0
+61,573724,394136,what are the social determinants of health,1,60.0
+62,573724,6063297,what are the social determinants of health,2,40.0
+63,573724,5902827,what are the social determinants of health,3,30.0
+64,573724,3418358,what are the social determinants of health,4,24.0
+65,573724,3964932,what are the social determinants of health,5,20.0
+66,573724,8318901,what are the social determinants of health,6,17.142857142857142
+67,573724,8318905,what are the social determinants of health,7,15.0
+68,573724,2782133,what are the social determinants of health,8,13.333333333333334
+69,573724,7176113,what are the social determinants of health,9,12.0
+70,573724,1293333,what are the social determinants of health,10,10.909090909090908
+71,573724,5721831,what are the social determinants of health,11,10.0
+72,168216,3344828,does legionella pneumophila cause pneumonia,0,120.0
+73,168216,1381477,does legionella pneumophila cause pneumonia,1,60.0
+74,168216,7337519,does legionella pneumophila cause pneumonia,2,40.0
+75,168216,1090088,does legionella pneumophila cause pneumonia,3,30.0
+76,168216,3830857,does legionella pneumophila cause pneumonia,4,24.0
+77,168216,3174840,does legionella pneumophila cause pneumonia,5,20.0
+78,168216,6329932,does legionella pneumophila cause pneumonia,6,17.142857142857142
+79,168216,8731623,does legionella pneumophila cause pneumonia,7,15.0
+80,168216,3198687,does legionella pneumophila cause pneumonia,8,13.333333333333334
+81,168216,3399715,does legionella pneumophila cause pneumonia,9,12.0
+82,168216,6061726,does legionella pneumophila cause pneumonia,10,10.909090909090908
+83,168216,661750,does legionella pneumophila cause pneumonia,11,10.0
+84,1133167,5674622,how is the weather in jamaica,0,120.0
+85,1133167,8160230,how is the weather in jamaica,1,60.0
+86,1133167,7793414,how is the weather in jamaica,2,40.0
+87,1133167,3421900,how is the weather in jamaica,3,30.0
+88,1133167,2439240,how is the weather in jamaica,4,24.0
+89,1133167,7236841,how is the weather in jamaica,5,20.0
+90,1133167,7195800,how is the weather in jamaica,6,17.142857142857142
+91,1133167,198295,how is the weather in jamaica,7,15.0
+92,1133167,190806,how is the weather in jamaica,8,13.333333333333334
+93,1133167,4498479,how is the weather in jamaica,9,12.0
+94,1133167,7093512,how is the weather in jamaica,10,10.909090909090908
+95,1133167,7091940,how is the weather in jamaica,11,10.0
+96,527433,8617271,types of dysarthria from cerebral palsy,0,120.0
+97,527433,6186391,types of dysarthria from cerebral palsy,1,60.0
+98,527433,5672166,types of dysarthria from cerebral palsy,2,40.0
+99,527433,7607669,types of dysarthria from cerebral palsy,3,30.0
+100,527433,4958694,types of dysarthria from cerebral palsy,4,24.0
+101,527433,1993690,types of dysarthria from cerebral palsy,5,20.0
+102,527433,1993699,types of dysarthria from cerebral palsy,6,17.142857142857142
+103,527433,301243,types of dysarthria from cerebral palsy,7,15.0
+104,527433,8617275,types of dysarthria from cerebral palsy,8,13.333333333333334
+105,527433,319844,types of dysarthria from cerebral palsy,9,12.0
+106,527433,3786813,types of dysarthria from cerebral palsy,10,10.909090909090908
+107,527433,3610972,types of dysarthria from cerebral palsy,11,10.0
+108,1037798,8760867,who is robert gray,0,120.0
+109,1037798,8760864,who is robert gray,1,60.0
+110,1037798,6060285,who is robert gray,2,40.0
+111,1037798,720665,who is robert gray,3,30.0
+112,1037798,1584153,who is robert gray,4,24.0
+113,1037798,7448498,who is robert gray,5,20.0
+114,1037798,5530672,who is robert gray,6,17.142857142857142
+115,1037798,6041458,who is robert gray,7,15.0
+116,1037798,7942921,who is robert gray,8,13.333333333333334
+117,1037798,7942925,who is robert gray,9,12.0
+118,1037798,7466652,who is robert gray,10,10.909090909090908
+119,1037798,8537479,who is robert gray,11,10.0
+120,915593,6923052,what types of food can you cook sous vide,0,120.0
+121,915593,82113,what types of food can you cook sous vide,1,60.0
+122,915593,8178998,what types of food can you cook sous vide,2,40.0
+123,915593,3538164,what types of food can you cook sous vide,3,30.0
+124,915593,1396707,what types of food can you cook sous vide,4,24.0
+125,915593,1396701,what types of food can you cook sous vide,5,20.0
+126,915593,82107,what types of food can you cook sous vide,6,17.142857142857142
+127,915593,3523599,what types of food can you cook sous vide,7,15.0
+128,915593,82111,what types of food can you cook sous vide,8,13.333333333333334
+129,915593,210379,what types of food can you cook sous vide,9,12.0
+130,915593,7837086,what types of food can you cook sous vide,10,10.909090909090908
+131,915593,7742098,what types of food can you cook sous vide,11,10.0
+132,264014,6337909,how long is life cycle of flea,0,120.0
+133,264014,96854,how long is life cycle of flea,1,60.0
+134,264014,3577343,how long is life cycle of flea,2,40.0
+135,264014,1610709,how long is life cycle of flea,3,30.0
+136,264014,5269173,how long is life cycle of flea,4,24.0
+137,264014,7317297,how long is life cycle of flea,5,20.0
+138,264014,8193533,how long is life cycle of flea,6,17.142857142857142
+139,264014,8531389,how long is life cycle of flea,7,15.0
+140,264014,4940561,how long is life cycle of flea,8,13.333333333333334
+141,264014,2909361,how long is life cycle of flea,9,12.0
+142,264014,2991665,how long is life cycle of flea,10,10.909090909090908
+143,264014,2927396,how long is life cycle of flea,11,10.0
+144,1121402,8052622,what can contour plowing reduce,0,120.0
+145,1121402,5189913,what can contour plowing reduce,1,60.0
+146,1121402,2900146,what can contour plowing reduce,2,40.0
+147,1121402,6350046,what can contour plowing reduce,3,30.0
+148,1121402,182369,what can contour plowing reduce,4,24.0
+149,1121402,182372,what can contour plowing reduce,5,20.0
+150,1121402,7125981,what can contour plowing reduce,6,17.142857142857142
+151,1121402,2998210,what can contour plowing reduce,7,15.0
+152,1121402,8235730,what can contour plowing reduce,8,13.333333333333334
+153,1121402,8089444,what can contour plowing reduce,9,12.0
+154,1121402,188210,what can contour plowing reduce,10,10.909090909090908
+155,1121402,8052619,what can contour plowing reduce,11,10.0
+156,962179,8689054,when was the salvation army founded,0,120.0
+157,962179,4511501,when was the salvation army founded,1,60.0
+158,962179,6675258,when was the salvation army founded,2,40.0
+159,962179,5653657,when was the salvation army founded,3,30.0
+160,962179,2329697,when was the salvation army founded,4,24.0
+161,962179,8785371,when was the salvation army founded,5,20.0
+162,962179,536177,when was the salvation army founded,6,17.142857142857142
+163,962179,5642478,when was the salvation army founded,7,15.0
+164,962179,6980697,when was the salvation army founded,8,13.333333333333334
+165,962179,2978866,when was the salvation army founded,9,12.0
+166,962179,5653659,when was the salvation army founded,10,10.909090909090908
+167,962179,4606390,when was the salvation army founded,11,10.0
+168,1117099,8093931,what is a active margin,0,120.0
+169,1117099,1798612,what is a active margin,1,60.0
+170,1117099,8838066,what is a active margin,2,40.0
+171,1117099,2882357,what is a active margin,3,30.0
+172,1117099,4441325,what is a active margin,4,24.0
+173,1117099,6122724,what is a active margin,5,20.0
+174,1117099,5258462,what is a active margin,6,17.142857142857142
+175,1117099,3630785,what is a active margin,7,15.0
+176,1117099,522831,what is a active margin,8,13.333333333333334
+177,1117099,7448033,what is a active margin,9,12.0
+178,1117099,7937424,what is a active margin,10,10.909090909090908
+179,1117099,3543106,what is a active margin,11,10.0
+180,148538,985491,difference between rn and bsn,0,120.0
+181,148538,4264129,difference between rn and bsn,1,60.0
+182,148538,1311204,difference between rn and bsn,2,40.0
+183,148538,1311206,difference between rn and bsn,3,30.0
+184,148538,8181574,difference between rn and bsn,4,24.0
+185,148538,8283532,difference between rn and bsn,5,20.0
+186,148538,2805681,difference between rn and bsn,6,17.142857142857142
+187,148538,6438297,difference between rn and bsn,7,15.0
+188,148538,6314272,difference between rn and bsn,8,13.333333333333334
+189,148538,2915327,difference between rn and bsn,9,12.0
+190,148538,8730430,difference between rn and bsn,10,10.909090909090908
+191,148538,2643564,difference between rn and bsn,11,10.0
+192,451602,2176453,medicare s definition of mechanical ventilation,0,120.0
+193,451602,2176450,medicare s definition of mechanical ventilation,1,60.0
+194,451602,998695,medicare s definition of mechanical ventilation,2,40.0
+195,451602,8485136,medicare s definition of mechanical ventilation,3,30.0
+196,451602,4874640,medicare s definition of mechanical ventilation,4,24.0
+197,451602,5655693,medicare s definition of mechanical ventilation,5,20.0
+198,451602,5417900,medicare s definition of mechanical ventilation,6,17.142857142857142
+199,451602,6251288,medicare s definition of mechanical ventilation,7,15.0
+200,451602,1277290,medicare s definition of mechanical ventilation,8,13.333333333333334
+201,451602,4453605,medicare s definition of mechanical ventilation,9,12.0
+202,451602,6815408,medicare s definition of mechanical ventilation,10,10.909090909090908
+203,451602,7345543,medicare s definition of mechanical ventilation,11,10.0
+204,359349,576629,how to find the midsegment of a trapezoid,0,120.0
+205,359349,68649,how to find the midsegment of a trapezoid,1,60.0
+206,359349,3223833,how to find the midsegment of a trapezoid,2,40.0
+207,359349,3193824,how to find the midsegment of a trapezoid,3,30.0
+208,359349,68653,how to find the midsegment of a trapezoid,4,24.0
+209,359349,68647,how to find the midsegment of a trapezoid,5,20.0
+210,359349,68648,how to find the midsegment of a trapezoid,6,17.142857142857142
+211,359349,2293820,how to find the midsegment of a trapezoid,7,15.0
+212,359349,3815056,how to find the midsegment of a trapezoid,8,13.333333333333334
+213,359349,4649651,how to find the midsegment of a trapezoid,9,12.0
+214,359349,2229870,how to find the midsegment of a trapezoid,10,10.909090909090908
+215,359349,4013721,how to find the midsegment of a trapezoid,11,10.0
+216,1115776,8106324,what is an aml surveillance analyst,0,120.0
+217,1115776,8106323,what is an aml surveillance analyst,1,60.0
+218,1115776,1049800,what is an aml surveillance analyst,2,40.0
+219,1115776,7668662,what is an aml surveillance analyst,3,30.0
+220,1115776,3469357,what is an aml surveillance analyst,4,24.0
+221,1115776,4314172,what is an aml surveillance analyst,5,20.0
+222,1115776,8106320,what is an aml surveillance analyst,6,17.142857142857142
+223,1115776,1532978,what is an aml surveillance analyst,7,15.0
+224,1115776,941057,what is an aml surveillance analyst,8,13.333333333333334
+225,1115776,2595908,what is an aml surveillance analyst,9,12.0
+226,1115776,4314176,what is an aml surveillance analyst,10,10.909090909090908
+227,1115776,7729518,what is an aml surveillance analyst,11,10.0
+228,1112341,8139256,what is the daily life of thai people,0,120.0
+229,1112341,8139255,what is the daily life of thai people,1,60.0
+230,1112341,2735216,what is the daily life of thai people,2,40.0
+231,1112341,6564222,what is the daily life of thai people,3,30.0
+232,1112341,2468296,what is the daily life of thai people,4,24.0
+233,1112341,1369482,what is the daily life of thai people,5,20.0
+234,1112341,2029536,what is the daily life of thai people,6,17.142857142857142
+235,1112341,8334041,what is the daily life of thai people,7,15.0
+236,1112341,8764445,what is the daily life of thai people,8,13.333333333333334
+237,1112341,4115463,what is the daily life of thai people,9,12.0
+238,1112341,7242813,what is the daily life of thai people,10,10.909090909090908
+239,1112341,7661870,what is the daily life of thai people,11,10.0
+240,131843,8305152,definition of a sigmet,0,120.0
+241,131843,985994,definition of a sigmet,1,60.0
+242,131843,2041693,definition of a sigmet,2,40.0
+243,131843,8305151,definition of a sigmet,3,30.0
+244,131843,5162928,definition of a sigmet,4,24.0
+245,131843,969496,definition of a sigmet,5,20.0
+246,131843,695452,definition of a sigmet,6,17.142857142857142
+247,131843,1528924,definition of a sigmet,7,15.0
+248,131843,8102602,definition of a sigmet,8,13.333333333333334
+249,131843,8305153,definition of a sigmet,9,12.0
+250,131843,8305154,definition of a sigmet,10,10.909090909090908
+251,131843,8305156,definition of a sigmet,11,10.0
+252,104861,459676,cost of interior concrete flooring,0,120.0
+253,104861,5703401,cost of interior concrete flooring,1,60.0
+254,104861,8546160,cost of interior concrete flooring,2,40.0
+255,104861,5073463,cost of interior concrete flooring,3,30.0
+256,104861,146178,cost of interior concrete flooring,4,24.0
+257,104861,314919,cost of interior concrete flooring,5,20.0
+258,104861,1521375,cost of interior concrete flooring,6,17.142857142857142
+259,104861,6151549,cost of interior concrete flooring,7,15.0
+260,104861,5248341,cost of interior concrete flooring,8,13.333333333333334
+261,104861,5588576,cost of interior concrete flooring,9,12.0
+262,104861,5150431,cost of interior concrete flooring,10,10.909090909090908
+263,104861,6074255,cost of interior concrete flooring,11,10.0
+264,833860,3437288,what is the most popular food in switzerland,0,120.0
+265,833860,6230227,what is the most popular food in switzerland,1,60.0
+266,833860,6621413,what is the most popular food in switzerland,2,40.0
+267,833860,2939012,what is the most popular food in switzerland,3,30.0
+268,833860,8035264,what is the most popular food in switzerland,4,24.0
+269,833860,4869129,what is the most popular food in switzerland,5,20.0
+270,833860,6230226,what is the most popular food in switzerland,6,17.142857142857142
+271,833860,6230229,what is the most popular food in switzerland,7,15.0
+272,833860,1524406,what is the most popular food in switzerland,8,13.333333333333334
+273,833860,8683095,what is the most popular food in switzerland,9,12.0
+274,833860,6083484,what is the most popular food in switzerland,10,10.909090909090908
+275,833860,6337626,what is the most popular food in switzerland,11,10.0
+276,207786,8273763,how are some sharks warm blooded,0,120.0
+277,207786,8273755,how are some sharks warm blooded,1,60.0
+278,207786,8185061,how are some sharks warm blooded,2,40.0
+279,207786,1864974,how are some sharks warm blooded,3,30.0
+280,207786,4660025,how are some sharks warm blooded,4,24.0
+281,207786,6309220,how are some sharks warm blooded,5,20.0
+282,207786,8185064,how are some sharks warm blooded,6,17.142857142857142
+283,207786,8273760,how are some sharks warm blooded,7,15.0
+284,207786,6031629,how are some sharks warm blooded,8,13.333333333333334
+285,207786,493413,how are some sharks warm blooded,9,12.0
+286,207786,1931368,how are some sharks warm blooded,10,10.909090909090908
+287,207786,8421669,how are some sharks warm blooded,11,10.0
+288,1114819,988373,what is durable medical equipment consist of,0,120.0
+289,1114819,5521373,what is durable medical equipment consist of,1,60.0
+290,1114819,8115440,what is durable medical equipment consist of,2,40.0
+291,1114819,8088105,what is durable medical equipment consist of,3,30.0
+292,1114819,8754400,what is durable medical equipment consist of,4,24.0
+293,1114819,1349557,what is durable medical equipment consist of,5,20.0
+294,1114819,1738248,what is durable medical equipment consist of,6,17.142857142857142
+295,1114819,1724528,what is durable medical equipment consist of,7,15.0
+296,1114819,988370,what is durable medical equipment consist of,8,13.333333333333334
+297,1114819,5628953,what is durable medical equipment consist of,9,12.0
+298,1114819,3906954,what is durable medical equipment consist of,10,10.909090909090908
+299,1114819,7588045,what is durable medical equipment consist of,11,10.0
+300,183378,8794302,exons definition biology,0,120.0
+301,183378,2533260,exons definition biology,1,60.0
+302,183378,3985764,exons definition biology,2,40.0
+303,183378,7707986,exons definition biology,3,30.0
+304,183378,2944155,exons definition biology,4,24.0
+305,183378,8026349,exons definition biology,5,20.0
+306,183378,5040199,exons definition biology,6,17.142857142857142
+307,183378,950480,exons definition biology,7,15.0
+308,183378,2437807,exons definition biology,8,13.333333333333334
+309,183378,749548,exons definition biology,9,12.0
+310,183378,2710646,exons definition biology,10,10.909090909090908
+311,183378,5817927,exons definition biology,11,10.0
+312,1106007,1334335,define visceral,0,120.0
+313,1106007,5836920,define visceral,1,60.0
+314,1106007,7163548,define visceral,2,40.0
+315,1106007,3775450,define visceral,3,30.0
+316,1106007,7500587,define visceral,4,24.0
+317,1106007,5780391,define visceral,5,20.0
+318,1106007,2960566,define visceral,6,17.142857142857142
+319,1106007,6808203,define visceral,7,15.0
+320,1106007,2146497,define visceral,8,13.333333333333334
+321,1106007,2628500,define visceral,9,12.0
+322,1106007,4250956,define visceral,10,10.909090909090908
+323,1106007,5805358,define visceral,11,10.0
+324,1124210,2258595,tracheids are part of,0,120.0
+325,1124210,8026740,tracheids are part of,1,60.0
+326,1124210,2461683,tracheids are part of,2,40.0
+327,1124210,931165,tracheids are part of,3,30.0
+328,1124210,5587711,tracheids are part of,4,24.0
+329,1124210,5587709,tracheids are part of,5,20.0
+330,1124210,3263727,tracheids are part of,6,17.142857142857142
+331,1124210,7806221,tracheids are part of,7,15.0
+332,1124210,8355477,tracheids are part of,8,13.333333333333334
+333,1124210,8026743,tracheids are part of,9,12.0
+334,1124210,94206,tracheids are part of,10,10.909090909090908
+335,1124210,2652096,tracheids are part of,11,10.0
+336,490595,7839904,rsa definition key,0,120.0
+337,490595,1929910,rsa definition key,1,60.0
+338,490595,2713034,rsa definition key,2,40.0
+339,490595,888598,rsa definition key,3,30.0
+340,490595,1929911,rsa definition key,4,24.0
+341,490595,5633631,rsa definition key,5,20.0
+342,490595,4842889,rsa definition key,6,17.142857142857142
+343,490595,5359207,rsa definition key,7,15.0
+344,490595,5359212,rsa definition key,8,13.333333333333334
+345,490595,8709994,rsa definition key,9,12.0
+346,490595,8796581,rsa definition key,10,10.909090909090908
+347,490595,5126694,rsa definition key,11,10.0
+348,1103812,8220086,who formed the commonwealth of independent states,0,120.0
+349,1103812,3843267,who formed the commonwealth of independent states,1,60.0
+350,1103812,8220088,who formed the commonwealth of independent states,2,40.0
+351,1103812,3940091,who formed the commonwealth of independent states,3,30.0
+352,1103812,5974245,who formed the commonwealth of independent states,4,24.0
+353,1103812,6668189,who formed the commonwealth of independent states,5,20.0
+354,1103812,3843266,who formed the commonwealth of independent states,6,17.142857142857142
+355,1103812,8220080,who formed the commonwealth of independent states,7,15.0
+356,1103812,6531857,who formed the commonwealth of independent states,8,13.333333333333334
+357,1103812,2719069,who formed the commonwealth of independent states,9,12.0
+358,1103812,2332189,who formed the commonwealth of independent states,10,10.909090909090908
+359,1103812,3708772,who formed the commonwealth of independent states,11,10.0
+360,87181,5197135,causes of left ventricular hypertrophy,0,120.0
+361,87181,7666831,causes of left ventricular hypertrophy,1,60.0
+362,87181,4689525,causes of left ventricular hypertrophy,2,40.0
+363,87181,8332547,causes of left ventricular hypertrophy,3,30.0
+364,87181,8151922,causes of left ventricular hypertrophy,4,24.0
+365,87181,8183981,causes of left ventricular hypertrophy,5,20.0
+366,87181,8683181,causes of left ventricular hypertrophy,6,17.142857142857142
+367,87181,5197133,causes of left ventricular hypertrophy,7,15.0
+368,87181,47211,causes of left ventricular hypertrophy,8,13.333333333333334
+369,87181,8332548,causes of left ventricular hypertrophy,9,12.0
+370,87181,4786305,causes of left ventricular hypertrophy,10,10.909090909090908
+371,87181,8151919,causes of left ventricular hypertrophy,11,10.0
+372,443396,8079046,lps laws definition,0,120.0
+373,443396,456708,lps laws definition,1,60.0
+374,443396,861667,lps laws definition,2,40.0
+375,443396,8606419,lps laws definition,3,30.0
+376,443396,4443004,lps laws definition,4,24.0
+377,443396,4443005,lps laws definition,5,20.0
+378,443396,6379300,lps laws definition,6,17.142857142857142
+379,443396,2346973,lps laws definition,7,15.0
+380,443396,8608830,lps laws definition,8,13.333333333333334
+381,443396,6390127,lps laws definition,9,12.0
+382,443396,6865498,lps laws definition,10,10.909090909090908
+383,443396,269576,lps laws definition,11,10.0
+384,1121709,3928432,what are the three percenters,0,120.0
+385,1121709,4965913,what are the three percenters,1,60.0
+386,1121709,7979370,what are the three percenters,2,40.0
+387,1121709,6351948,what are the three percenters,3,30.0
+388,1121709,5263894,what are the three percenters,4,24.0
+389,1121709,3914204,what are the three percenters,5,20.0
+390,1121709,7810595,what are the three percenters,6,17.142857142857142
+391,1121709,5473437,what are the three percenters,7,15.0
+392,1121709,2500210,what are the three percenters,8,13.333333333333334
+393,1121709,3034289,what are the three percenters,9,12.0
+394,1121709,3604170,what are the three percenters,10,10.909090909090908
+395,1121709,3604171,what are the three percenters,11,10.0
+396,87452,8819111,causes of military suicide,0,120.0
+397,87452,8333919,causes of military suicide,1,60.0
+398,87452,8050012,causes of military suicide,2,40.0
+399,87452,5772156,causes of military suicide,3,30.0
+400,87452,7965011,causes of military suicide,4,24.0
+401,87452,2882002,causes of military suicide,5,20.0
+402,87452,5751686,causes of military suicide,6,17.142857142857142
+403,87452,6471117,causes of military suicide,7,15.0
+404,87452,6018169,causes of military suicide,8,13.333333333333334
+405,87452,4872055,causes of military suicide,9,12.0
+406,87452,979028,causes of military suicide,10,10.909090909090908
+407,87452,8152222,causes of military suicide,11,10.0
+408,855410,8651775,what is theraderm used for,0,120.0
+409,855410,8651776,what is theraderm used for,1,60.0
+410,855410,7498789,what is theraderm used for,2,40.0
+411,855410,3044895,what is theraderm used for,3,30.0
+412,855410,3177469,what is theraderm used for,4,24.0
+413,855410,6640300,what is theraderm used for,5,20.0
+414,855410,1358118,what is theraderm used for,6,17.142857142857142
+415,855410,1232443,what is theraderm used for,7,15.0
+416,855410,7579542,what is theraderm used for,8,13.333333333333334
+417,855410,7579543,what is theraderm used for,9,12.0
+418,855410,6790341,what is theraderm used for,10,10.909090909090908
+419,855410,804328,what is theraderm used for,11,10.0
+420,1114646,8117093,what is famvir prescribed for,0,120.0
+421,1114646,8117087,what is famvir prescribed for,1,60.0
+422,1114646,1277568,what is famvir prescribed for,2,40.0
+423,1114646,1864742,what is famvir prescribed for,3,30.0
+424,1114646,8679641,what is famvir prescribed for,4,24.0
+425,1114646,2262175,what is famvir prescribed for,5,20.0
+426,1114646,2633793,what is famvir prescribed for,6,17.142857142857142
+427,1114646,527189,what is famvir prescribed for,7,15.0
+428,1114646,4716906,what is famvir prescribed for,8,13.333333333333334
+429,1114646,2048474,what is famvir prescribed for,9,12.0
+430,1114646,4656405,what is famvir prescribed for,10,10.909090909090908
+431,1114646,4656404,what is famvir prescribed for,11,10.0
+432,19335,8412684,anthropological definition of environment,0,120.0
+433,19335,7267248,anthropological definition of environment,1,60.0
+434,19335,359421,anthropological definition of environment,2,40.0
+435,19335,4555256,anthropological definition of environment,3,30.0
+436,19335,2590612,anthropological definition of environment,4,24.0
+437,19335,1285993,anthropological definition of environment,5,20.0
+438,19335,6278891,anthropological definition of environment,6,17.142857142857142
+439,19335,527690,anthropological definition of environment,7,15.0
+440,19335,3063404,anthropological definition of environment,8,13.333333333333334
+441,19335,1549280,anthropological definition of environment,9,12.0
+442,19335,5086744,anthropological definition of environment,10,10.909090909090908
+443,19335,6335116,anthropological definition of environment,11,10.0
+444,47923,5032362,axon terminals or synaptic knob definition,0,120.0
+445,47923,8641107,axon terminals or synaptic knob definition,1,60.0
+446,47923,3348834,axon terminals or synaptic knob definition,2,40.0
+447,47923,5147527,axon terminals or synaptic knob definition,3,30.0
+448,47923,2044900,axon terminals or synaptic knob definition,4,24.0
+449,47923,1964653,axon terminals or synaptic knob definition,5,20.0
+450,47923,1868437,axon terminals or synaptic knob definition,6,17.142857142857142
+451,47923,1681334,axon terminals or synaptic knob definition,7,15.0
+452,47923,2284134,axon terminals or synaptic knob definition,8,13.333333333333334
+453,47923,766019,axon terminals or synaptic knob definition,9,12.0
+454,47923,8418681,axon terminals or synaptic knob definition,10,10.909090909090908
+455,47923,6919836,axon terminals or synaptic knob definition,11,10.0
+456,405717,6654655,is cdg airport in main paris,0,120.0
+457,405717,7447941,is cdg airport in main paris,1,60.0
+458,405717,6786304,is cdg airport in main paris,2,40.0
+459,405717,2747485,is cdg airport in main paris,3,30.0
+460,405717,1849743,is cdg airport in main paris,4,24.0
+461,405717,702386,is cdg airport in main paris,5,20.0
+462,405717,7447942,is cdg airport in main paris,6,17.142857142857142
+463,405717,8433852,is cdg airport in main paris,7,15.0
+464,405717,2642838,is cdg airport in main paris,8,13.333333333333334
+465,405717,7288996,is cdg airport in main paris,9,12.0
+466,405717,8433858,is cdg airport in main paris,10,10.909090909090908
+467,405717,2365660,is cdg airport in main paris,11,10.0
+468,182539,57444,example of monotonic function,0,120.0
+469,182539,57443,example of monotonic function,1,60.0
+470,182539,7371255,example of monotonic function,2,40.0
+471,182539,2909961,example of monotonic function,3,30.0
+472,182539,7579347,example of monotonic function,4,24.0
+473,182539,5871830,example of monotonic function,5,20.0
+474,182539,1620148,example of monotonic function,6,17.142857142857142
+475,182539,1620150,example of monotonic function,7,15.0
+476,182539,738025,example of monotonic function,8,13.333333333333334
+477,182539,57447,example of monotonic function,9,12.0
+478,182539,8428693,example of monotonic function,10,10.909090909090908
+479,182539,3883081,example of monotonic function,11,10.0
+480,1113437,8128798,what is physical description of spruce,0,120.0
+481,1113437,8128790,what is physical description of spruce,1,60.0
+482,1113437,4013871,what is physical description of spruce,2,40.0
+483,1113437,6147925,what is physical description of spruce,3,30.0
+484,1113437,3518300,what is physical description of spruce,4,24.0
+485,1113437,3518304,what is physical description of spruce,5,20.0
+486,1113437,7377275,what is physical description of spruce,6,17.142857142857142
+487,1113437,2842614,what is physical description of spruce,7,15.0
+488,1113437,1870345,what is physical description of spruce,8,13.333333333333334
+489,1113437,4065689,what is physical description of spruce,9,12.0
+490,1113437,3049194,what is physical description of spruce,10,10.909090909090908
+491,1113437,5514589,what is physical description of spruce,11,10.0
+492,1129237,128984,hydrogen is a liquid below what temperature,0,120.0
+493,1129237,2697752,hydrogen is a liquid below what temperature,1,60.0
+494,1129237,895802,hydrogen is a liquid below what temperature,2,40.0
+495,1129237,6868144,hydrogen is a liquid below what temperature,3,30.0
+496,1129237,8668033,hydrogen is a liquid below what temperature,4,24.0
+497,1129237,6080460,hydrogen is a liquid below what temperature,5,20.0
+498,1129237,8349993,hydrogen is a liquid below what temperature,6,17.142857142857142
+499,1129237,5094333,hydrogen is a liquid below what temperature,7,15.0
+500,1129237,5786421,hydrogen is a liquid below what temperature,8,13.333333333333334
+501,1129237,6471875,hydrogen is a liquid below what temperature,9,12.0
+502,1129237,3905802,hydrogen is a liquid below what temperature,10,10.909090909090908
+503,1129237,5906130,hydrogen is a liquid below what temperature,11,10.0
+504,146187,8434623,difference between a mcdouble and a double cheeseburger,0,120.0
+505,146187,8434626,difference between a mcdouble and a double cheeseburger,1,60.0
+506,146187,8434624,difference between a mcdouble and a double cheeseburger,2,40.0
+507,146187,315525,difference between a mcdouble and a double cheeseburger,3,30.0
+508,146187,8434622,difference between a mcdouble and a double cheeseburger,4,24.0
+509,146187,8434619,difference between a mcdouble and a double cheeseburger,5,20.0
+510,146187,744165,difference between a mcdouble and a double cheeseburger,6,17.142857142857142
+511,146187,8434618,difference between a mcdouble and a double cheeseburger,7,15.0
+512,146187,744167,difference between a mcdouble and a double cheeseburger,8,13.333333333333334
+513,146187,2226093,difference between a mcdouble and a double cheeseburger,9,12.0
+514,146187,4777144,difference between a mcdouble and a double cheeseburger,10,10.909090909090908
+515,146187,6430260,difference between a mcdouble and a double cheeseburger,11,10.0

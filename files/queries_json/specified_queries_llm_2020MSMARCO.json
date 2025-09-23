@@ -1,0 +1,1622 @@
+{
+    "1030303": {
+        "query": "who is aziz hashim",
+        "specific_queries": [
+            {
+                "qid": "1030303000",
+                "query": "Who is Aziz Hashim and what is his role in the UAE business community, particularly in the retail sector ",
+                "bert_score": 0.8560119867324829
+            },
+            {
+                "qid": "1030303004",
+                "query": "Who is Aziz Hashim in relation to the Indian expatriate community in the Gulf, and how has he supported them through his ventures ",
+                "bert_score": 0.846345841884613
+            },
+            {
+                "qid": "1030303002",
+                "query": "How did Aziz Hashim build the LuLu Hypermarket chain, and what are some key milestones in his entrepreneurial journey ",
+                "bert_score": 0.8435280323028564
+            },
+            {
+                "qid": "1030303003",
+                "query": "What awards or recognitions has Aziz Hashim received for his contributions to business and philanthropy in the Middle East ",
+                "bert_score": 0.8404335379600525
+            },
+            {
+                "qid": "1030303001",
+                "query": "Can you provide details about Aziz Hashims background, including his education and early career before founding the LuLu Group ",
+                "bert_score": 0.8372581005096436
+            }
+        ]
+    },
+    "1037496": {
+        "query": "who is rep scalise",
+        "specific_queries": [
+            {
+                "qid": "1037496004",
+                "query": "Who is Rep  Steve Scalise in the context of the 2023 Speaker of the House elections, and why was he nominated ",
+                "bert_score": 0.8221721053123474
+            },
+            {
+                "qid": "1037496003",
+                "query": "What are Rep  Steve Scalises key policy positions, and how do they align with Louisianas 1st congressional district priorities ",
+                "bert_score": 0.8220970034599304
+            },
+            {
+                "qid": "1037496000",
+                "query": "Who is Rep  Steve Scalise, and what is his role in the current U S  House of Representatives leadership ",
+                "bert_score": 0.8167046308517456
+            },
+            {
+                "qid": "1037496002",
+                "query": "Who is Rep  Steve Scalise, and how did his 2023 shooting incident impact his public profile and policy work ",
+                "bert_score": 0.8149857521057129
+            },
+            {
+                "qid": "1037496001",
+                "query": "Can you provide background on Rep  Steve Scalises political career, including his tenure as House Majority Leader ",
+                "bert_score": 0.808855414390564
+            }
+        ]
+    },
+    "1043135": {
+        "query": "who killed nicholas ii of russia",
+        "specific_queries": [
+            {
+                "qid": "1043135000",
+                "query": "According to official Soviet historical records, who was responsible for the execution of Nicholas II of Russia and his family in 1918 ",
+                "bert_score": 0.8385531902313232
+            },
+            {
+                "qid": "1043135001",
+                "query": "Which Bolshevik leaders directly ordered or oversaw the killing of Tsar Nicholas II during the Russian Revolution, and what evidence links them to the event ",
+                "bert_score": 0.8269420862197876
+            },
+            {
+                "qid": "1043135002",
+                "query": "How do modern Russian historians differ from Western accounts when assigning blame for the assassination of Nicholas II in Ekaterinburg ",
+                "bert_score": 0.8183421492576599
+            },
+            {
+                "qid": "1043135003",
+                "query": "Were there any foreign powers or secret societies, like the Freemasons or British intelligence, implicated in conspiracy theories surrounding the death of Nicholas II ",
+                "bert_score": 0.811146080493927
+            },
+            {
+                "qid": "1043135004",
+                "query": "What role did the local Ural Soviet, particularly figures like Yakov Yurovsky, play in the planning and execution of Nicholas IIs murder compared to higher ranking Bolsheviks like Lenin or Sverdlov ",
+                "bert_score": 0.7948969602584839
+            }
+        ]
+    },
+    "1051399": {
+        "query": "who sings monk theme song",
+        "specific_queries": [
+            {
+                "qid": "1051399001",
+                "query": "Which artist sings the  Monk  theme song used in the opening credits of the early seasons ",
+                "bert_score": 0.8818019032478333
+            },
+            {
+                "qid": "1051399004",
+                "query": "Who sings the  Monk  theme song in the US version, and is it different from the international versions ",
+                "bert_score": 0.8714982867240906
+            },
+            {
+                "qid": "1051399002",
+                "query": "Who is the vocalist behind the  Monk  theme song, and was it ever released as a standalone single ",
+                "bert_score": 0.8616206049919128
+            },
+            {
+                "qid": "1051399000",
+                "query": "Who performed the original theme song for the TV show  Monk , and did they also compose the music ",
+                "bert_score": 0.8614299893379211
+            },
+            {
+                "qid": "1051399003",
+                "query": "Can you name the singer of the  Monk  theme song, and did they appear in any episodes of the show ",
+                "bert_score": 0.8535828590393066
+            }
+        ]
+    },
+    "1064670": {
+        "query": "why do hunters pattern their shotguns",
+        "specific_queries": [
+            {
+                "qid": "1064670000",
+                "query": "Why do waterfowl hunters spend time patterning their shotguns before duck season, and how does choke selection affect the process ",
+                "bert_score": 0.9089064598083496
+            },
+            {
+                "qid": "1064670003",
+                "query": "Why do competitive clay shooters pattern their shotguns differently than deer hunters using slugs, and what adjustments do they make for skeet vs  trap ",
+                "bert_score": 0.9013683795928955
+            },
+            {
+                "qid": "1064670002",
+                "query": "How does patterning a shotgun with steel shot compare to lead shot in terms of spread and density, and why is this important for migratory bird hunters ",
+                "bert_score": 0.8879045844078064
+            },
+            {
+                "qid": "1064670001",
+                "query": "Whats the purpose of patterning a shotgun for turkey hunting, and how does the effective range differ from patterning for upland birds like pheasants ",
+                "bert_score": 0.8734050989151001
+            },
+            {
+                "qid": "1064670004",
+                "query": "For home defense shotguns, is patterning still necessary, and how does the pattern tightness at close range  e g , 710 yards  impact stopping power compared to hunting loads ",
+                "bert_score": 0.8522281050682068
+            }
+        ]
+    },
+    "1071750": {
+        "query": "why is pete rose banned from hall of fame",
+        "specific_queries": [
+            {
+                "qid": "1071750000",
+                "query": "Why is Pete Rose still banned from the Baseball Hall of Fame despite his career achievements in MLB ",
+                "bert_score": 0.910270631313324
+            },
+            {
+                "qid": "1071750002",
+                "query": "How does Pete Roses ban from the Hall of Fame compare to other controversial exclusions in baseball history ",
+                "bert_score": 0.8937942981719971
+            },
+            {
+                "qid": "1071750001",
+                "query": "What were the specific gambling related violations that led to Pete Roses permanent ineligibility for the Hall of Fame ",
+                "bert_score": 0.8820067644119263
+            },
+            {
+                "qid": "1071750004",
+                "query": "Why do some baseball fans argue that Pete Rose should be in the Hall of Fame despite his betting scandal, while others support his exclusion ",
+                "bert_score": 0.8785604238510132
+            },
+            {
+                "qid": "1071750003",
+                "query": "Could Pete Rose ever be reinstated into the Hall of Fame, and what would it take for MLB to lift his ban ",
+                "bert_score": 0.8758935928344727
+            }
+        ]
+    },
+    "1105792": {
+        "query": "define geon",
+        "specific_queries": [
+            {
+                "qid": "1105792003",
+                "query": "What does  geon  refer to in the field of synthetic biology or genetic engineering, and how is it applied in lab settings ",
+                "bert_score": 0.8371831178665161
+            },
+            {
+                "qid": "1105792002",
+                "query": "Can you explain the meaning of  geon  as used in the 1955 paper by John Archibald Wheeler, and how it relates to electromagnetic or gravitational wave phenomena ",
+                "bert_score": 0.8365442752838135
+            },
+            {
+                "qid": "1105792000",
+                "query": "What is the definition of  geon  in the context of theoretical physics or cosmology, particularly in relation to closed timelike curves ",
+                "bert_score": 0.8348216414451599
+            },
+            {
+                "qid": "1105792001",
+                "query": "How is the term  geon  defined in geology or planetary science, and how does it differ from similar geological formations ",
+                "bert_score": 0.8306646943092346
+            },
+            {
+                "qid": "1105792004",
+                "query": "In science fiction literature, how is the concept of a  geon  typically described, and what are some notable examples of its use in stories or novels ",
+                "bert_score": 0.8274056315422058
+            }
+        ]
+    },
+    "1106979": {
+        "query": "define pareto chart in statistics",
+        "specific_queries": [
+            {
+                "qid": "1106979000",
+                "query": "How would you explain a Pareto chart to someone analyzing customer complaint data in a manufacturing plant, and what statistical principles does it rely on ",
+                "bert_score": 0.8746869564056396
+            },
+            {
+                "qid": "1106979004",
+                "query": "When teaching an introductory statistics course, how would you define a Pareto chart while connecting it to real world examples like inventory management or defect analysis in software testing ",
+                "bert_score": 0.8718317747116089
+            },
+            {
+                "qid": "1106979001",
+                "query": "Can you provide a step by step definition of a Pareto chart as used in Six Sigma quality control, including how it differs from a standard bar chart ",
+                "bert_score": 0.8675532937049866
+            },
+            {
+                "qid": "1106979002",
+                "query": "In healthcare analytics, how is a Pareto chart applied to prioritize patient safety issues, and what statistical thresholds  e g , cumulative percentage  are typically used ",
+                "bert_score": 0.8668881058692932
+            },
+            {
+                "qid": "1106979003",
+                "query": "For a supply chain manager tracking delivery delays, how would a Pareto chart help identify the most critical bottlenecks, and what statistical rules  e g , 80 20  guide its interpretation ",
+                "bert_score": 0.8539082407951355
+            }
+        ]
+    },
+    "1108651": {
+        "query": "what the best way to get clothes white",
+        "specific_queries": [
+            {
+                "qid": "1108651000",
+                "query": "Whats the best way to get yellowed white clothes bright again using natural ingredients at home ",
+                "bert_score": 0.9136762022972107
+            },
+            {
+                "qid": "1108651004",
+                "query": "Whats the quickest way to whiten white clothes before an event when I only have a few hours and no bleach on hand ",
+                "bert_score": 0.886737048625946
+            },
+            {
+                "qid": "1108651002",
+                "query": "Whats the most effective method to restore white athletic wear  like gym shirts or socks  that have turned grayish from sweat stains ",
+                "bert_score": 0.8730700612068176
+            },
+            {
+                "qid": "1108651001",
+                "query": "How can I safely whiten delicate white fabrics like silk or lace without causing damage ",
+                "bert_score": 0.8584906458854675
+            },
+            {
+                "qid": "1108651003",
+                "query": "For a small business laundering white hotel linens, what commercial grade techniques keep them crisp and white after repeated washes ",
+                "bert_score": 0.85188227891922
+            }
+        ]
+    },
+    "1109707": {
+        "query": "what medium do radio waves travel through",
+        "specific_queries": [
+            {
+                "qid": "1109707000",
+                "query": "What medium do radio waves primarily travel through when transmitting signals between satellites in Earth s upper atmosphere ",
+                "bert_score": 0.9297357201576233
+            },
+            {
+                "qid": "1109707004",
+                "query": "What medium do emergency radio waves rely on to travel through mountainous terrain where line of sight transmission is obstructed ",
+                "bert_score": 0.9051501154899597
+            },
+            {
+                "qid": "1109707001",
+                "query": "Through which medium do radio waves propagate most efficiently in urban environments with high rise buildings and dense infrastructure ",
+                "bert_score": 0.8972486853599548
+            },
+            {
+                "qid": "1109707002",
+                "query": "What medium allows radio waves to travel the farthest during underwater communication between submarines ",
+                "bert_score": 0.8956612944602966
+            },
+            {
+                "qid": "1109707003",
+                "query": "How does the medium through which radio waves travel differ in space  a vacuum  compared to Earths troposphere during weather radar operations ",
+                "bert_score": 0.8934747576713562
+            }
+        ]
+    },
+    "1110678": {
+        "query": "what is the un fao",
+        "specific_queries": [
+            {
+                "qid": "1110678000",
+                "query": "How does the UN FAO support small scale farmers in sub Saharan Africa, and what are its key initiatives in the region ",
+                "bert_score": 0.8367851376533508
+            },
+            {
+                "qid": "1110678001",
+                "query": "What is the role of the UN FAO in global food security, and how has it responded to recent crises like the Ukraine wars impact on grain supplies ",
+                "bert_score": 0.8362084031105042
+            },
+            {
+                "qid": "1110678003",
+                "query": "What are the main differences between the UN FAO and the World Food Programme  WFP , and how do they collaborate in emergency hunger relief efforts ",
+                "bert_score": 0.8309575319290161
+            },
+            {
+                "qid": "1110678004",
+                "query": "How does the UN FAOs  GlobeFish  platform track and report on global seafood trade trends, and what insights has it provided on overfishing in the Pacific ",
+                "bert_score": 0.8254632353782654
+            },
+            {
+                "qid": "1110678002",
+                "query": "Can you explain the UN FAOs  Codex Alimentarius  program and how it influences international food safety standards for exported goods ",
+                "bert_score": 0.8154249787330627
+            }
+        ]
+    },
+    "1113256": {
+        "query": "what is reba mcentire s net worth",
+        "specific_queries": [
+            {
+                "qid": "1113256004",
+                "query": "What was Reba McEntires net worth at the peak of her career in the 1990s, and how has it grown since then with her investments and endorsements ",
+                "bert_score": 0.8495768308639526
+            },
+            {
+                "qid": "1113256002",
+                "query": "What is Reba McEntires net worth after her recent Las Vegas residency and the success of her 2023 album  Not That Fancy  ",
+                "bert_score": 0.8442365527153015
+            },
+            {
+                "qid": "1113256000",
+                "query": "As of 2024, what is Reba McEntires estimated net worth, including her earnings from music, acting, and business ventures ",
+                "bert_score": 0.8429570198059082
+            },
+            {
+                "qid": "1113256001",
+                "query": "How does Reba McEntires net worth compare to other top female country singers like Dolly Parton or Shania Twain ",
+                "bert_score": 0.8361261487007141
+            },
+            {
+                "qid": "1113256003",
+                "query": "How much of Reba McEntires net worth comes from her TV and film roles, such as  Reba  and  Tremors , versus her music career ",
+                "bert_score": 0.8221824169158936
+            }
+        ]
+    },
+    "1115210": {
+        "query": "what is chaff and flare",
+        "specific_queries": [
+            {
+                "qid": "1115210001",
+                "query": "What are the key differences between chaff and flare in terms of their composition, deployment, and effectiveness against modern missile threats ",
+                "bert_score": 0.8662992119789124
+            },
+            {
+                "qid": "1115210002",
+                "query": "Can someone explain chaff and flare in simple terms, especially how theyre used by fighter jets during combat or training exercises ",
+                "bert_score": 0.8628612160682678
+            },
+            {
+                "qid": "1115210003",
+                "query": "What are the real world applications of chaff and flare beyond military aviation, such as in naval ships or civilian countermeasures ",
+                "bert_score": 0.8605329394340515
+            },
+            {
+                "qid": "1115210000",
+                "query": "How do chaff and flare systems work in military aircraft to evade radar guided and heat seeking missiles ",
+                "bert_score": 0.8575084805488586
+            },
+            {
+                "qid": "1115210004",
+                "query": "How have chaff and flare technologies evolved since World War II, and what are the latest advancements in electronic countermeasure systems that replace or supplement them ",
+                "bert_score": 0.8538994193077087
+            }
+        ]
+    },
+    "1116380": {
+        "query": "what is a nonconformity earth science",
+        "specific_queries": [
+            {
+                "qid": "1116380001",
+                "query": "Can you explain what a nonconformity is in earth science, with examples from the Grand Canyons rock formations ",
+                "bert_score": 0.8757807016372681
+            },
+            {
+                "qid": "1116380002",
+                "query": "What distinguishes a nonconformity from other types of unconformities  like angular or disconformity  in stratigraphic analysis ",
+                "bert_score": 0.8489463329315186
+            },
+            {
+                "qid": "1116380004",
+                "query": "What are the key visual indicators of a nonconformity in field geology, and how do they differ in coastal versus desert environments ",
+                "bert_score": 0.8487601280212402
+            },
+            {
+                "qid": "1116380003",
+                "query": "In petroleum geology, how does identifying a nonconformity help in locating potential oil traps beneath ancient erosion surfaces ",
+                "bert_score": 0.8468445539474487
+            },
+            {
+                "qid": "1116380000",
+                "query": "How do geologists define nonconformity in the context of sedimentary rock layers overlying igneous or metamorphic basement rocks ",
+                "bert_score": 0.8299381136894226
+            }
+        ]
+    },
+    "1121353": {
+        "query": "what can you do about discrimination in the workplace in oklahoma city",
+        "specific_queries": [
+            {
+                "qid": "1121353000",
+                "query": "What legal steps can an employee take to report racial discrimination at a small business in Oklahoma City, and are there local organizations that offer free legal advice ",
+                "bert_score": 0.9013363122940063
+            },
+            {
+                "qid": "1121353001",
+                "query": "How does Oklahoma Citys anti discrimination policy protect LGBTQ+ workers, and what should someone do if they face harassment from a supervisor in a corporate office ",
+                "bert_score": 0.8962169885635376
+            },
+            {
+                "qid": "1121353002",
+                "query": "If a woman in Oklahoma City experiences gender based pay discrimination at a tech startup, what government agencies or hotlines can she contact for help ",
+                "bert_score": 0.8869789838790894
+            },
+            {
+                "qid": "1121353004",
+                "query": "As a temporary worker in Oklahoma City, what recourse do I have if Im being discriminated against based on my national origin at a warehouse job, and can I file a claim without fear of retaliation ",
+                "bert_score": 0.883641242980957
+            },
+            {
+                "qid": "1121353003",
+                "query": "What are the deadlines and procedures for filing a workplace discrimination complaint with the Oklahoma City Office of Civil Rights for a disabled employee denied reasonable accommodations ",
+                "bert_score": 0.8831762671470642
+            }
+        ]
+    },
+    "1122767": {
+        "query": "what amino produces carnitine",
+        "specific_queries": [
+            {
+                "qid": "1122767000",
+                "query": "Which essential amino acid is the primary precursor for carnitine biosynthesis in the human liver ",
+                "bert_score": 0.8980327248573303
+            },
+            {
+                "qid": "1122767001",
+                "query": "What amino acids are involved in carnitine production, and how does lysine deficiency affect this process ",
+                "bert_score": 0.8915666937828064
+            },
+            {
+                "qid": "1122767003",
+                "query": "In patients with genetic disorders like primary carnitine deficiency, which amino acid pathway is disrupted in carnitine production ",
+                "bert_score": 0.8825889825820923
+            },
+            {
+                "qid": "1122767004",
+                "query": "How does the combination of lysine and methionine contribute to carnitine synthesis in vegans with limited animal protein intake ",
+                "bert_score": 0.8680734634399414
+            },
+            {
+                "qid": "1122767002",
+                "query": "For athletes supplementing with L carnitine, which dietary amino acid should they prioritize to support endogenous synthesis ",
+                "bert_score": 0.8517325520515442
+            }
+        ]
+    },
+    "1127540": {
+        "query": "meaning of shebang",
+        "specific_queries": [
+            {
+                "qid": "1127540002",
+                "query": "Can you explain the meaning of  shebang  as it appears in the first line of a Python script ",
+                "bert_score": 0.8571288585662842
+            },
+            {
+                "qid": "1127540001",
+                "query": "How is the term  shebang  used in programming, and what is its origin in shell scripting ",
+                "bert_score": 0.849271833896637
+            },
+            {
+                "qid": "1127540000",
+                "query": "What does  shebang  mean in the context of Unix or Linux script files  e g , `#  bin bash`  ",
+                "bert_score": 0.834252655506134
+            },
+            {
+                "qid": "1127540003",
+                "query": "What does  the whole shebang  mean in informal American English, and how is it used in conversation ",
+                "bert_score": 0.8319706916809082
+            },
+            {
+                "qid": "1127540004",
+                "query": "Is there a difference between the technical meaning of  shebang  in computing and its slang usage in phrases like  the whole shebang  ",
+                "bert_score": 0.8292968273162842
+            }
+        ]
+    },
+    "1131069": {
+        "query": "how many sons robert kraft has",
+        "specific_queries": [
+            {
+                "qid": "1131069000",
+                "query": "How many biological sons does New England Patriots owner Robert Kraft have, and what are their names ",
+                "bert_score": 0.886679470539093
+            },
+            {
+                "qid": "1131069002",
+                "query": "How many sons does Robert Kraft have, and have any of them been involved in the Patriots organization or other family businesses ",
+                "bert_score": 0.8798355460166931
+            },
+            {
+                "qid": "1131069004",
+                "query": "How many sons does Robert Kraft have, and is there any information about their careers outside of the NFL or sports industry ",
+                "bert_score": 0.8757327198982239
+            },
+            {
+                "qid": "1131069003",
+                "query": "In recent biographies or profiles, how many sons are mentioned as part of Robert Krafts immediate family ",
+                "bert_score": 0.8632911443710327
+            },
+            {
+                "qid": "1131069001",
+                "query": "According to public records or interviews, how many sons does businessman Robert Kraft have from his marriage to Myra Kraft ",
+                "bert_score": 0.8630126118659973
+            }
+        ]
+    },
+    "1132532": {
+        "query": "average annual income data analyst",
+        "specific_queries": [
+            {
+                "qid": "1132532000",
+                "query": "What is the average annual salary for an entry level data analyst in the United States as of 2024 ",
+                "bert_score": 0.8552558422088623
+            },
+            {
+                "qid": "1132532004",
+                "query": "What is the average yearly earnings range for freelance data analysts specializing in Python and SQL, based on Upwork or Toptal platform data ",
+                "bert_score": 0.8530018329620361
+            },
+            {
+                "qid": "1132532003",
+                "query": "Can you provide the median annual wage for data analysts in the healthcare sector in the UK, broken down by NHS vs  private hospitals ",
+                "bert_score": 0.8489975929260254
+            },
+            {
+                "qid": "1132532001",
+                "query": "How does the average yearly income of a senior data analyst in the tech industry compare between New York City and San Francisco ",
+                "bert_score": 0.8488138914108276
+            },
+            {
+                "qid": "1132532002",
+                "query": "What is the typical annual compensation  including bonuses  for a data analyst with 5 years of experience working remotely for a Fortune 500 company ",
+                "bert_score": 0.8354565501213074
+            }
+        ]
+    },
+    "1133579": {
+        "query": "how does granulation tissue start",
+        "specific_queries": [
+            {
+                "qid": "1133579001",
+                "query": "How does granulation tissue begin to develop in surgical incisions compared to traumatic wounds, and what role do growth factors like VEGF play in the process ",
+                "bert_score": 0.9046611189842224
+            },
+            {
+                "qid": "1133579003",
+                "query": "What are the key differences in how granulation tissue starts in acute burns versus pressure injuries, and how does moisture balance influence this process ",
+                "bert_score": 0.896852433681488
+            },
+            {
+                "qid": "1133579000",
+                "query": "What are the initial cellular and molecular events that trigger granulation tissue formation during the proliferative phase of wound healing in diabetic patients ",
+                "bert_score": 0.8839014768600464
+            },
+            {
+                "qid": "1133579002",
+                "query": "In chronic venous ulcers, what delays the onset of granulation tissue, and how does the presence of biofilm or necrotic tissue affect its initiation ",
+                "bert_score": 0.8812578320503235
+            },
+            {
+                "qid": "1133579004",
+                "query": "During dental socket healing after a tooth extraction, what are the first signs of granulation tissue formation, and how does smoking or poor oral hygiene alter its early development ",
+                "bert_score": 0.8771652579307556
+            }
+        ]
+    },
+    "1136043": {
+        "query": "difference between a hotel and motel",
+        "specific_queries": [
+            {
+                "qid": "1136043002",
+                "query": "What distinguishes a budget motel from a mid range hotel for families planning a week long vacation near a national park ",
+                "bert_score": 0.8882384300231934
+            },
+            {
+                "qid": "1136043000",
+                "query": "What are the key differences between staying at a hotel versus a motel when traveling on a long road trip across the U S  ",
+                "bert_score": 0.8834051489830017
+            },
+            {
+                "qid": "1136043004",
+                "query": "How do the safety, privacy, and accessibility features of hotels and motels differ for solo female travelers in urban vs  rural settings ",
+                "bert_score": 0.8572314381599426
+            },
+            {
+                "qid": "1136043001",
+                "query": "How do hotels and motels compare in terms of amenities, pricing, and location convenience for business travelers in major cities like New York or London ",
+                "bert_score": 0.855122983455658
+            },
+            {
+                "qid": "1136043003",
+                "query": "Are there structural or service differences between hotels and motels that make one better suited for extended stays  e g , 1+ month  in suburban areas ",
+                "bert_score": 0.8463159799575806
+            }
+        ]
+    },
+    "1136047": {
+        "query": "difference between a company s strategy and business model is",
+        "specific_queries": [
+            {
+                "qid": "1136047000",
+                "query": "How does the difference between a companys strategy and business model impact decision making for a startup in the tech industry ",
+                "bert_score": 0.9069002270698547
+            },
+            {
+                "qid": "1136047002",
+                "query": "What are the practical differences between a companys strategy and business model, and how do they influence financial performance in a competitive retail sector ",
+                "bert_score": 0.8993826508522034
+            },
+            {
+                "qid": "1136047001",
+                "query": "Can you explain the key distinctions between a companys strategy and business model when applied to a multinational corporation operating in emerging markets ",
+                "bert_score": 0.8941547274589539
+            },
+            {
+                "qid": "1136047003",
+                "query": "For a small family owned business transitioning to digital operations, how does the relationship between strategy and business model differ compared to a large enterprise ",
+                "bert_score": 0.8834320306777954
+            },
+            {
+                "qid": "1136047004",
+                "query": "In the context of a nonprofit organization, how do the concepts of strategy and business model diverge, and why does this matter for sustainability and funding ",
+                "bert_score": 0.8735774159431458
+            }
+        ]
+    },
+    "1136962": {
+        "query": "why did the ancient egyptians call their land kemet or black land",
+        "specific_queries": [
+            {
+                "qid": "1136962001",
+                "query": "How did the annual Nile floods influence the ancient Egyptians  decision to name their fertile homeland  Kemet   Black Land , and what role did this play in their farming practices ",
+                "bert_score": 0.8793867230415344
+            },
+            {
+                "qid": "1136962004",
+                "query": "What archaeological or textual evidence explains why the ancient Egyptians called their land  Kemet   Black Land , and how did this name evolve over different dynasties ",
+                "bert_score": 0.8782104849815369
+            },
+            {
+                "qid": "1136962003",
+                "query": "Why did the ancient Egyptians use the term  Kemet   Black Land  specifically for the fertile regions along the Nile, and how did this naming convention differ in Upper vs  Lower Egypt ",
+                "bert_score": 0.8742373585700989
+            },
+            {
+                "qid": "1136962000",
+                "query": "What was the agricultural and geographical significance behind the ancient Egyptians referring to their land as  Kemet   Black Land , and how did this contrast with the surrounding  Deshret   Red Land  ",
+                "bert_score": 0.8693698644638062
+            },
+            {
+                "qid": "1136962002",
+                "query": "In what ways did the ancient Egyptians  term  Kemet   Black Land  reflect their religious and cosmological beliefs about fertility, rebirth, and the god Hapi ",
+                "bert_score": 0.8592017292976379
+            }
+        ]
+    },
+    "118440": {
+        "query": "define bmt medical",
+        "specific_queries": [
+            {
+                "qid": "118440001",
+                "query": "Can you explain what BMT stands for in medical terms, specifically for patients undergoing treatment for leukemia or lymphoma ",
+                "bert_score": 0.8394493460655212
+            },
+            {
+                "qid": "118440000",
+                "query": "What is the medical definition of BMT in the context of cancer treatment, and how does it differ from other stem cell therapies ",
+                "bert_score": 0.8355060815811157
+            },
+            {
+                "qid": "118440004",
+                "query": "In the field of hematology, how is BMT  bone marrow transplantation  formally defined, and what are its primary indications for use ",
+                "bert_score": 0.8251981139183044
+            },
+            {
+                "qid": "118440003",
+                "query": "What is the clinical definition of BMT, and what are the key differences between autologous and allogeneic bone marrow transplants ",
+                "bert_score": 0.824569046497345
+            },
+            {
+                "qid": "118440002",
+                "query": "How do healthcare professionals define BMT  bone marrow transplant  in pediatric oncology compared to adult cases ",
+                "bert_score": 0.8215146660804749
+            }
+        ]
+    },
+    "121171": {
+        "query": "define etruscans",
+        "specific_queries": [
+            {
+                "qid": "121171001",
+                "query": "Can you provide a concise definition of the Etruscans, focusing on their language, religion, and political structure compared to ancient Greeks and Romans ",
+                "bert_score": 0.8092487454414368
+            },
+            {
+                "qid": "121171000",
+                "query": "How would you define the Etruscans in the context of pre Roman Italian civilization, and what key archaeological evidence supports their cultural influence ",
+                "bert_score": 0.8071837425231934
+            },
+            {
+                "qid": "121171003",
+                "query": "What is the scholarly consensus on defining the Etruscans, particularly regarding their debated origins  local Italian vs  Anatolian migration theories  ",
+                "bert_score": 0.8066312074661255
+            },
+            {
+                "qid": "121171004",
+                "query": "In the context of art history, how would you define the Etruscans, highlighting their distinctive funerary practices, metalwork, and contributions to early Roman aesthetics ",
+                "bert_score": 0.8050031661987305
+            },
+            {
+                "qid": "121171002",
+                "query": "For a high school history project, how would you explain who the Etruscans were, including their geographical location  modern day Tuscany  and their eventual absorption into the Roman Republic ",
+                "bert_score": 0.7976797819137573
+            }
+        ]
+    },
+    "135802": {
+        "query": "definition of laudable",
+        "specific_queries": [
+            {
+                "qid": "135802001",
+                "query": "Can you explain the meaning of  laudable  in a business context, especially when describing an employees performance in a review ",
+                "bert_score": 0.8427215814590454
+            },
+            {
+                "qid": "135802003",
+                "query": "What does  laudable  mean in legal or ethical discussions, particularly when assessing the intentions behind an action ",
+                "bert_score": 0.8352279663085938
+            },
+            {
+                "qid": "135802004",
+                "query": "Could you provide the definition of  laudable  and give examples of its usage in historical texts, like speeches or political documents ",
+                "bert_score": 0.8311691880226135
+            },
+            {
+                "qid": "135802002",
+                "query": "How would you define  laudable  in an academic setting, such as when evaluating a research papers contributions to its field ",
+                "bert_score": 0.8267816305160522
+            },
+            {
+                "qid": "135802000",
+                "query": "What is the dictionary definition of  laudable,  and how does it differ from similar words like  commendable  or  praiseworthy  in formal writing ",
+                "bert_score": 0.8188732266426086
+            }
+        ]
+    },
+    "141630": {
+        "query": "describe how muscles and bones work together to produce movement",
+        "specific_queries": [
+            {
+                "qid": "141630000",
+                "query": "Explain the biomechanics of how skeletal muscles and bones interact during a sprint, focusing on the role of tendons and leverage in the legs ",
+                "bert_score": 0.9131072759628296
+            },
+            {
+                "qid": "141630002",
+                "query": "Describe the physiological process by which muscles and bones work together to produce movement in a weightlifter performing a deadlift, including the role of the spine and pelvic girdle ",
+                "bert_score": 0.9054807424545288
+            },
+            {
+                "qid": "141630001",
+                "query": "How do the muscles and bones of the human hand coordinate to perform fine motor tasks like writing or playing a musical instrument ",
+                "bert_score": 0.8918132781982422
+            },
+            {
+                "qid": "141630003",
+                "query": "What is the step by step mechanism by which the biceps and triceps muscles, along with the humerus, radius, and ulna, enable flexion and extension of the elbow during a push up ",
+                "bert_score": 0.8588003516197205
+            },
+            {
+                "qid": "141630004",
+                "query": "How do aging related changes in muscle mass  sarcopenia  and bone density  osteoporosis  alter the efficiency of muscle bone interaction in producing movement in elderly individuals ",
+                "bert_score": 0.8518300652503967
+            }
+        ]
+    },
+    "156498": {
+        "query": "do google docs auto save",
+        "specific_queries": [
+            {
+                "qid": "156498000",
+                "query": "Does Google Docs automatically save changes while working offline on a Chromebook ",
+                "bert_score": 0.8876575827598572
+            },
+            {
+                "qid": "156498003",
+                "query": "Does Google Docs auto save versions of my document even if I dont manually click  Save  in a shared workspace ",
+                "bert_score": 0.8804527521133423
+            },
+            {
+                "qid": "156498001",
+                "query": "How often does Google Docs auto save when multiple people are editing the same document simultaneously ",
+                "bert_score": 0.8792271614074707
+            },
+            {
+                "qid": "156498002",
+                "query": "If I lose internet connection, will Google Docs still auto save my progress on a mobile device ",
+                "bert_score": 0.8651428818702698
+            },
+            {
+                "qid": "156498004",
+                "query": "Whats the auto save interval for Google Docs when editing a large file  e g , 100+ pages  on a slow internet connection ",
+                "bert_score": 0.8609420657157898
+            }
+        ]
+    },
+    "169208": {
+        "query": "does mississippi have an income tax",
+        "specific_queries": [
+            {
+                "qid": "169208001",
+                "query": "Does Mississippi have a state income tax for retirees who receive Social Security benefits and pension income ",
+                "bert_score": 0.8982805013656616
+            },
+            {
+                "qid": "169208004",
+                "query": "Does Mississippi impose a state income tax on military personnel stationed there, or are there exemptions under the Servicemembers Civil Relief Act ",
+                "bert_score": 0.8676786422729492
+            },
+            {
+                "qid": "169208003",
+                "query": "For a small business owner operating as an LLC in Mississippi, what are the state income tax implications on pass through income ",
+                "bert_score": 0.8586913347244263
+            },
+            {
+                "qid": "169208002",
+                "query": "Im considering moving to Mississippi for a job how does its state income tax rate compare to neighboring states like Alabama or Tennessee ",
+                "bert_score": 0.857651948928833
+            },
+            {
+                "qid": "169208000",
+                "query": "As a remote worker living in Mississippi but earning income from a company based in California, do I still need to pay Mississippi state income tax ",
+                "bert_score": 0.8555671572685242
+            }
+        ]
+    },
+    "174463": {
+        "query": "dog day afternoon meaning",
+        "specific_queries": [
+            {
+                "qid": "174463003",
+                "query": "Whats the cultural significance of calling a lazy, hot afternoon a  dog day afternoon  in Mediterranean countries ",
+                "bert_score": 0.8668661117553711
+            },
+            {
+                "qid": "174463002",
+                "query": "Is  dog day afternoon  a reference to the 1975 crime film, or does it have an older origin in meteorology ",
+                "bert_score": 0.8554341197013855
+            },
+            {
+                "qid": "174463004",
+                "query": "In Australian English, is  dog day afternoon  used the same way as in American English, or does it imply something else ",
+                "bert_score": 0.8441926836967468
+            },
+            {
+                "qid": "174463001",
+                "query": "How does the idiom  dog day afternoon  differ from  dog days of summer  in terms of historical usage ",
+                "bert_score": 0.843546450138092
+            },
+            {
+                "qid": "174463000",
+                "query": "What does the phrase  dog days of afternoon  mean in the context of Southern U S  summer slang ",
+                "bert_score": 0.8425617218017578
+            }
+        ]
+    },
+    "23849": {
+        "query": "are naturalization records public information",
+        "specific_queries": [
+            {
+                "qid": "23849002",
+                "query": "Do Canadian naturalization records become public information after a certain number of years, and where can I find them for someone who was naturalized in Toronto in 1965 ",
+                "bert_score": 0.8820196986198425
+            },
+            {
+                "qid": "23849001",
+                "query": "Are U S  naturalization records from the 1980s considered public information, and if so, how can I request them through the USCIS Genealogy Program ",
+                "bert_score": 0.8806966543197632
+            },
+            {
+                "qid": "23849000",
+                "query": "Can I access my great grandfathers naturalization records from the early 1900s through public archives in New York City, or are there privacy restrictions ",
+                "bert_score": 0.8641853332519531
+            },
+            {
+                "qid": "23849004",
+                "query": "Are naturalization records for individuals who were minors at the time of naturalization  e g , through their parents  treated as public information, or do they have additional privacy protections under U S  law ",
+                "bert_score": 0.8636243939399719
+            },
+            {
+                "qid": "23849003",
+                "query": "If Im researching a historical figures immigration status, are their naturalization records from 19th century California available to the public, or do I need special permission ",
+                "bert_score": 0.8608658313751221
+            }
+        ]
+    },
+    "258062": {
+        "query": "how long does it take to remove wisdom tooth",
+        "specific_queries": [
+            {
+                "qid": "258062000",
+                "query": "How long does a standard wisdom tooth extraction procedure take if all four teeth are removed at once under general anesthesia ",
+                "bert_score": 0.9254174828529358
+            },
+            {
+                "qid": "258062001",
+                "query": "Whats the typical recovery time for wisdom tooth removal when only one impacted tooth is extracted, and how does it differ from multiple extractions ",
+                "bert_score": 0.9104587435722351
+            },
+            {
+                "qid": "258062002",
+                "query": "For someone with severe dental anxiety, how long does the actual wisdom tooth removal surgery take if done with IV sedation, and does the procedure time vary by tooth position ",
+                "bert_score": 0.9094159007072449
+            },
+            {
+                "qid": "258062003",
+                "query": "How long does a wisdom tooth extraction take in an emergency situation  e g , severe infection or swelling  compared to a planned elective procedure ",
+                "bert_score": 0.8964695334434509
+            },
+            {
+                "qid": "258062004",
+                "query": "If a wisdom tooth is fully erupted and not impacted, how much faster is the removal process compared to a partially erupted or horizontally impacted tooth ",
+                "bert_score": 0.8912744522094727
+            }
+        ]
+    },
+    "324585": {
+        "query": "how much money do motivational speakers make",
+        "specific_queries": [
+            {
+                "qid": "324585003",
+                "query": "How much money do motivational speakers make in countries like India, the UK, or Canada compared to the United States ",
+                "bert_score": 0.9290437698364258
+            },
+            {
+                "qid": "324585001",
+                "query": "How much do motivational speakers earn per keynote speech at corporate events versus virtual webinars ",
+                "bert_score": 0.9219096899032593
+            },
+            {
+                "qid": "324585002",
+                "query": "Whats the typical salary range for motivational speakers who work full time versus those who do it as a side hustle ",
+                "bert_score": 0.8864148259162903
+            },
+            {
+                "qid": "324585000",
+                "query": "What is the average annual income for top motivational speakers in the U S  compared to those just starting out ",
+                "bert_score": 0.8798338174819946
+            },
+            {
+                "qid": "324585004",
+                "query": "What are the earnings differences between motivational speakers who self publish books and those who rely solely on speaking engagements ",
+                "bert_score": 0.8745250701904297
+            }
+        ]
+    },
+    "330975": {
+        "query": "how much would it cost to install my own wind turbine",
+        "specific_queries": [
+            {
+                "qid": "330975000",
+                "query": "How much would it cost to install a small residential wind turbine for a home in a rural area with average wind speeds of 12 mph ",
+                "bert_score": 0.9350491762161255
+            },
+            {
+                "qid": "330975002",
+                "query": "How much does it cost to install a DIY wind turbine kit for a backyard in a suburban neighborhood, and what hidden expenses should I expect ",
+                "bert_score": 0.9256030321121216
+            },
+            {
+                "qid": "330975004",
+                "query": "How much would it cost to install a hybrid solar wind turbine system for a farm in the Midwest, and are there any federal or state incentives that could lower the price ",
+                "bert_score": 0.9227379560470581
+            },
+            {
+                "qid": "330975001",
+                "query": "What is the estimated total cost, including permits and labor, to install a 10 kW off grid wind turbine on a 5 acre property in Texas ",
+                "bert_score": 0.8964442014694214
+            },
+            {
+                "qid": "330975003",
+                "query": "What is the price range for installing a vertical axis wind turbine on a coastal property with high salt exposure and wind speeds of 15+ mph ",
+                "bert_score": 0.889856219291687
+            }
+        ]
+    },
+    "332593": {
+        "query": "how often to button quail lay eggs",
+        "specific_queries": [
+            {
+                "qid": "332593000",
+                "query": "How frequently do domestic button quail hens lay eggs when kept in a backyard coop with controlled lighting  14 hours day  ",
+                "bert_score": 0.8941644430160522
+            },
+            {
+                "qid": "332593001",
+                "query": "Whats the typical egg laying frequency for button quail raised in a tropical climate with natural daylight cycles ",
+                "bert_score": 0.8891664743423462
+            },
+            {
+                "qid": "332593003",
+                "query": "Do button quail lay eggs year round, or does their production slow down during winter months in temperate regions ",
+                "bert_score": 0.884408712387085
+            },
+            {
+                "qid": "332593002",
+                "query": "How often can I expect button quail to lay eggs if theyre fed a high protein diet  24 26   versus a standard commercial feed ",
+                "bert_score": 0.8813973665237427
+            },
+            {
+                "qid": "332593004",
+                "query": "Whats the average egg laying rate for button quail in their first year compared to older hens  2+ years  ",
+                "bert_score": 0.8802435398101807
+            }
+        ]
+    },
+    "336901": {
+        "query": "how old is vanessa redgrave",
+        "specific_queries": [
+            {
+                "qid": "336901001",
+                "query": "How old was Vanessa Redgrave when she won her first Oscar, and how does that compare to her age now ",
+                "bert_score": 0.8912241458892822
+            },
+            {
+                "qid": "336901002",
+                "query": "In the context of British theatre history, how old is Vanessa Redgrave, and how long has she been active in the industry ",
+                "bert_score": 0.8846679329872131
+            },
+            {
+                "qid": "336901000",
+                "query": "As of 2024, how old is Vanessa Redgrave, and what are some of her most notable roles in the past decade ",
+                "bert_score": 0.8718342185020447
+            },
+            {
+                "qid": "336901003",
+                "query": "For a film studies research paper, what is Vanessa Redgraves current age, and how does her career longevity compare to other actors from her generation ",
+                "bert_score": 0.8629302382469177
+            },
+            {
+                "qid": "336901004",
+                "query": "If Vanessa Redgrave was born in 1937, how old would she be during the release of  Atonement   2007 , and what was her role in that film ",
+                "bert_score": 0.8395476937294006
+            }
+        ]
+    },
+    "390360": {
+        "query": "ia suffix meaning",
+        "specific_queries": [
+            {
+                "qid": "390360001",
+                "query": "Can you explain the origin and meaning of the   ia  suffix commonly found in scientific or Latin based terms ",
+                "bert_score": 0.8308042287826538
+            },
+            {
+                "qid": "390360000",
+                "query": "What does the suffix   ia  mean in medical terminology, especially in conditions like insomnia or anemia ",
+                "bert_score": 0.8250775337219238
+            },
+            {
+                "qid": "390360002",
+                "query": "How is the suffix   ia  used in geographical names  e g , Australia, Indonesia , and does it have a different meaning there ",
+                "bert_score": 0.8157495260238647
+            },
+            {
+                "qid": "390360003",
+                "query": "In linguistic terms, what are some examples of words ending with   ia  and how does the suffix modify their meaning compared to the root word ",
+                "bert_score": 0.81486576795578
+            },
+            {
+                "qid": "390360004",
+                "query": "When learning English as a second language, how can understanding the suffix   ia  help in decoding unfamiliar words like  euphoria  or  paranoia  ",
+                "bert_score": 0.8091254234313965
+            }
+        ]
+    },
+    "405163": {
+        "query": "is caffeine an narcotic",
+        "specific_queries": [
+            {
+                "qid": "405163000",
+                "query": "Is caffeine classified as a narcotic under U S  federal drug scheduling laws, and how does it compare to substances like cocaine or opioids ",
+                "bert_score": 0.8611422777175903
+            },
+            {
+                "qid": "405163002",
+                "query": "From a pharmacological standpoint, does caffeine meet the medical definition of a narcotic, or is it more accurately described as a stimulant ",
+                "bert_score": 0.8610242009162903
+            },
+            {
+                "qid": "405163003",
+                "query": "In countries with strict drug policies  e g , Singapore or the UAE , is caffeine ever legally considered a narcotic, and what are the implications for travelers carrying energy drinks or pills ",
+                "bert_score": 0.8506866693496704
+            },
+            {
+                "qid": "405163001",
+                "query": "Do sports regulatory bodies  like WADA or NCAA  treat caffeine as a narcotic or performance enhancing drug in competitive athletics ",
+                "bert_score": 0.8476560115814209
+            },
+            {
+                "qid": "405163004",
+                "query": "If someone is recovering from narcotic addiction, could high caffeine intake  e g , from coffee or pre workout supplements  trigger similar neurological dependence patterns ",
+                "bert_score": 0.8367341756820679
+            }
+        ]
+    },
+    "42255": {
+        "query": "average salary for dental hygienist in nebraska",
+        "specific_queries": [
+            {
+                "qid": "42255000",
+                "query": "What is the average annual salary for a full time dental hygienist in Omaha, Nebraska, compared to rural areas of the state ",
+                "bert_score": 0.9115561246871948
+            },
+            {
+                "qid": "42255001",
+                "query": "How does the average hourly wage for a dental hygienist in Lincoln, Nebraska, differ for entry level vs  experienced professionals ",
+                "bert_score": 0.9088702201843262
+            },
+            {
+                "qid": "42255002",
+                "query": "What is the current average salary for a dental hygienist working in a pediatric dental office in Nebraska, and how has it changed in the last 5 years ",
+                "bert_score": 0.9060919880867004
+            },
+            {
+                "qid": "42255003",
+                "query": "For a dental hygienist in Nebraska with a bachelors degree and 5+ years of experience, what is the average salary range in private practice vs  public health clinics ",
+                "bert_score": 0.8904605507850647
+            },
+            {
+                "qid": "42255004",
+                "query": "How does the average salary of a dental hygienist in western Nebraska  e g , Scottsbluff  compare to the state average, and what factors influence the difference ",
+                "bert_score": 0.8808276653289795
+            }
+        ]
+    },
+    "47210": {
+        "query": "average wedding dress alteration cost",
+        "specific_queries": [
+            {
+                "qid": "47210004",
+                "query": "Whats the typical cost of wedding dress alterations for a secondhand or vintage gown that requires extensive repairs and adjustments ",
+                "bert_score": 0.9053165316581726
+            },
+            {
+                "qid": "47210000",
+                "query": "What is the average cost of wedding dress alterations in New York City for a designer gown with intricate beading ",
+                "bert_score": 0.8988324999809265
+            },
+            {
+                "qid": "47210003",
+                "query": "On average, how much should I budget for wedding dress alterations if Im plus size and need significant resizing ",
+                "bert_score": 0.8917257785797119
+            },
+            {
+                "qid": "47210002",
+                "query": "Whats the price range for last minute wedding dress alterations  hem, bustle, and side seams  in Los Angeles ",
+                "bert_score": 0.8885509967803955
+            },
+            {
+                "qid": "47210001",
+                "query": "How much do basic wedding dress alterations typically cost in a small town bridal shop compared to high end boutiques ",
+                "bert_score": 0.8879878520965576
+            }
+        ]
+    },
+    "555530": {
+        "query": "what are best foods to lower cholesterol",
+        "specific_queries": [
+            {
+                "qid": "555530000",
+                "query": "What are the best foods to lower LDL cholesterol for someone with a family history of heart disease ",
+                "bert_score": 0.9443891644477844
+            },
+            {
+                "qid": "555530002",
+                "query": "What are the top cholesterol lowering foods recommended for middle aged adults with high triglycerides ",
+                "bert_score": 0.922060489654541
+            },
+            {
+                "qid": "555530004",
+                "query": "What are the best quick and easy to find foods to lower cholesterol for busy professionals who eat out frequently ",
+                "bert_score": 0.9213538765907288
+            },
+            {
+                "qid": "555530001",
+                "query": "Which plant based foods are most effective for lowering cholesterol in vegetarians or vegans ",
+                "bert_score": 0.9020555019378662
+            },
+            {
+                "qid": "555530003",
+                "query": "For someone with type 2 diabetes, what are the safest and most effective foods to help reduce cholesterol levels ",
+                "bert_score": 0.9001150131225586
+            }
+        ]
+    },
+    "583468": {
+        "query": "what carvedilol used for",
+        "specific_queries": [
+            {
+                "qid": "583468001",
+                "query": "Can carvedilol be used to manage high blood pressure in elderly patients with diabetes, and what are the potential side effects to monitor ",
+                "bert_score": 0.8657808303833008
+            },
+            {
+                "qid": "583468003",
+                "query": "What are the off label uses of carvedilol, and is it ever recommended for conditions like migraine prevention or anxiety ",
+                "bert_score": 0.8541309833526611
+            },
+            {
+                "qid": "583468000",
+                "query": "What is carvedilol primarily prescribed for in patients with chronic heart failure, and how does it differ from other beta blockers like metoprolol ",
+                "bert_score": 0.8503100872039795
+            },
+            {
+                "qid": "583468004",
+                "query": "For someone with both hypertension and mild liver impairment, is carvedilol a safe choice, and how might the dosage need to be adjusted ",
+                "bert_score": 0.845930814743042
+            },
+            {
+                "qid": "583468002",
+                "query": "How effective is carvedilol for reducing symptoms in people with left ventricular dysfunction after a heart attack, and whats the typical dosage ",
+                "bert_score": 0.8424729704856873
+            }
+        ]
+    },
+    "640502": {
+        "query": "what does it mean if your tsh is low",
+        "specific_queries": [
+            {
+                "qid": "640502000",
+                "query": "What does it mean if your TSH levels are consistently low in blood tests, even though you dont have any obvious hyperthyroidism symptoms like weight loss or rapid heartbeat ",
+                "bert_score": 0.8976845145225525
+            },
+            {
+                "qid": "640502001",
+                "query": "Im a 35 year old woman with fatigue and hair loss what could it indicate if my TSH is low but my free T4 is normal, according to my latest lab results ",
+                "bert_score": 0.8737359642982483
+            },
+            {
+                "qid": "640502002",
+                "query": "If an elderly patients TSH is low but they dont have classic hyperthyroidism signs, could it be due to medications like steroids or dopamine agonists instead of a thyroid disorder ",
+                "bert_score": 0.8512840867042542
+            },
+            {
+                "qid": "640502003",
+                "query": "My doctor said my TSH is slightly low during pregnancy should I be concerned about gestational thyrotoxicosis, or is this a normal fluctuation in the first trimester ",
+                "bert_score": 0.8437870144844055
+            },
+            {
+                "qid": "640502004",
+                "query": "After starting a ketogenic diet, my TSH dropped below the normal range  Could this be diet related, or should I get tested for conditions like subclinical hyperthyroidism or pituitary issues ",
+                "bert_score": 0.8422130346298218
+            }
+        ]
+    },
+    "67316": {
+        "query": "can fever cause miscarriage early pregnancy",
+        "specific_queries": [
+            {
+                "qid": "67316001",
+                "query": "Is there a link between fever caused by infections like flu or UTIs in early pregnancy and the likelihood of miscarriage, according to recent medical studies ",
+                "bert_score": 0.871310293674469
+            },
+            {
+                "qid": "67316003",
+                "query": "For someone with a history of recurrent miscarriages, does having a fever in early pregnancy pose a higher risk than for those without prior pregnancy loss ",
+                "bert_score": 0.866928219795227
+            },
+            {
+                "qid": "67316000",
+                "query": "Can a high fever  over 102 F  during the first trimester increase the risk of miscarriage, and what steps can be taken to reduce the risk ",
+                "bert_score": 0.8606894612312317
+            },
+            {
+                "qid": "67316002",
+                "query": "How does a persistent low grade fever  around 100 F  in the first 8 weeks of pregnancy compare to a sudden spike in temperature in terms of miscarriage risk ",
+                "bert_score": 0.850845456123352
+            },
+            {
+                "qid": "67316004",
+                "query": "Are there specific fever reducing medications  like acetaminophen vs  ibuprofen  that are safer to use in early pregnancy to minimize miscarriage risk while managing high temperature ",
+                "bert_score": 0.8450998663902283
+            }
+        ]
+    },
+    "673670": {
+        "query": "what is a alm",
+        "specific_queries": [
+            {
+                "qid": "673670000",
+                "query": "What is an alm in the context of medieval European agriculture and land measurement ",
+                "bert_score": 0.8894205093383789
+            },
+            {
+                "qid": "673670001",
+                "query": "Can you explain what an alm is as referenced in Scandinavian folklore or mythology ",
+                "bert_score": 0.8468883633613586
+            },
+            {
+                "qid": "673670002",
+                "query": "What does the term  alm  mean in German or Dutch, and how is it used in modern language ",
+                "bert_score": 0.8458305597305298
+            },
+            {
+                "qid": "673670003",
+                "query": "Ive seen  alm  mentioned in historical documents about Alpine regions what role did it play in traditional farming or pastoral systems ",
+                "bert_score": 0.8288976550102234
+            },
+            {
+                "qid": "673670004",
+                "query": "Is  alm  a technical term in hydrology or geography, and if so, how does it differ from similar concepts like  meadow  or  pasture  ",
+                "bert_score": 0.8191143274307251
+            }
+        ]
+    },
+    "701453": {
+        "query": "what is a statutory deed",
+        "specific_queries": [
+            {
+                "qid": "701453003",
+                "query": "What is a statutory deed in New Zealand, and what are the key legal requirements for executing one in a family trust scenario ",
+                "bert_score": 0.8952802419662476
+            },
+            {
+                "qid": "701453002",
+                "query": "How is a statutory deed defined in Singapores legal system, and when is it required for real estate transactions ",
+                "bert_score": 0.8935839533805847
+            },
+            {
+                "qid": "701453000",
+                "query": "What is a statutory deed in the context of UK property law, and how does it differ from a standard deed ",
+                "bert_score": 0.8924782872200012
+            },
+            {
+                "qid": "701453001",
+                "query": "Can you explain what a statutory deed is under Australian corporate law, particularly when used for company restructuring ",
+                "bert_score": 0.8851779699325562
+            },
+            {
+                "qid": "701453004",
+                "query": "In Canadian business law, what constitutes a statutory deed, and what are the implications if its not properly registered with the relevant authorities ",
+                "bert_score": 0.8776540160179138
+            }
+        ]
+    },
+    "730539": {
+        "query": "what is chronometer who invented it",
+        "specific_queries": [
+            {
+                "qid": "730539000",
+                "query": "What is a marine chronometer, and how did John Harrisons invention in the 18th century revolutionize naval navigation during long sea voyages ",
+                "bert_score": 0.8618882894515991
+            },
+            {
+                "qid": "730539002",
+                "query": "Who invented the first accurate chronometer, and what role did the British Longitude Act of 1714 play in motivating its development for solving the longitude problem at sea ",
+                "bert_score": 0.858601987361908
+            },
+            {
+                "qid": "730539003",
+                "query": "How does a Swiss certified chronometer  like those tested by COSC  differ from the historical chronometers used by explorers like Captain Cook, and who were the key inventors behind these advancements ",
+                "bert_score": 0.8543499708175659
+            },
+            {
+                "qid": "730539001",
+                "query": "Can you explain the difference between a modern wristwatch chronometer and the original mechanical chronometers developed for precise timekeeping in astronomy and maritime exploration ",
+                "bert_score": 0.8465704917907715
+            },
+            {
+                "qid": "730539004",
+                "query": "In the context of horology, what defines a chronometer today, and how did early inventors like Pierre Le Roy and Ferdinand Berthoud contribute to its evolution alongside John Harrisons famous H4 model ",
+                "bert_score": 0.8442472815513611
+            }
+        ]
+    },
+    "768208": {
+        "query": "what is mamey",
+        "specific_queries": [
+            {
+                "qid": "768208000",
+                "query": "What is mamey fruit, and how does its taste compare to other tropical fruits like mango or papaya ",
+                "bert_score": 0.8736603260040283
+            },
+            {
+                "qid": "768208003",
+                "query": "What is mamey, and why is it sometimes called  mamey colorado  or  mamey rojo  in Caribbean countries like Cuba or the Dominican Republic ",
+                "bert_score": 0.8610748052597046
+            },
+            {
+                "qid": "768208004",
+                "query": "Ive heard mamey is used in desserts and smoothies what exactly is it, and are there any easy recipes to try with it ",
+                "bert_score": 0.8470983505249023
+            },
+            {
+                "qid": "768208002",
+                "query": "I found a fruit labeled  mamey  at an Asian grocery store what is it, and how do I know if its ripe enough to eat ",
+                "bert_score": 0.8428165912628174
+            },
+            {
+                "qid": "768208001",
+                "query": "Can you explain what mamey sapote is, including its nutritional benefits and common uses in Mexican or Central American cuisine ",
+                "bert_score": 0.8397794961929321
+            }
+        ]
+    },
+    "877809": {
+        "query": "what metal are hip replacements made of",
+        "specific_queries": [
+            {
+                "qid": "877809000",
+                "query": "What metals are commonly used in modern hip replacement implants, and how do they compare in terms of durability and biocompatibility ",
+                "bert_score": 0.8860363960266113
+            },
+            {
+                "qid": "877809002",
+                "query": "How have the materials used in hip replacements evolved over the past 20 years, and which metal alloys are now considered the gold standard in 2024 ",
+                "bert_score": 0.8773853182792664
+            },
+            {
+                "qid": "877809003",
+                "query": "What are the differences in metal composition between partial hip replacements and total hip arthroplasty implants, and why might a surgeon choose one over the other ",
+                "bert_score": 0.8730317950248718
+            },
+            {
+                "qid": "877809001",
+                "query": "For patients with metal allergies, what alternative materials are available for hip replacements besides traditional cobalt chromium or titanium alloys ",
+                "bert_score": 0.8622510433197021
+            },
+            {
+                "qid": "877809004",
+                "query": "In countries with strict medical regulations like the EU or Japan, what specific metal alloys are approved for hip replacements, and are there regional variations in material preferences ",
+                "bert_score": 0.8608836531639099
+            }
+        ]
+    },
+    "911232": {
+        "query": "what type of conflict does della face in o henry the gift of the magi",
+        "specific_queries": [
+            {
+                "qid": "911232002",
+                "query": "What type of emotional conflict does Della face in  The Gift of the Magi  when she realizes the sacrifice she must make to afford a gift for her husband ",
+                "bert_score": 0.8859773874282837
+            },
+            {
+                "qid": "911232004",
+                "query": "How does the societal pressure of gift giving during Christmas in  The Gift of the Magi  contribute to the external and internal conflicts Della experiences ",
+                "bert_score": 0.8619670867919922
+            },
+            {
+                "qid": "911232003",
+                "query": "In O  Henrys  The Gift of the Magi , what moral or ethical conflict does Della encounter when choosing between personal attachment and selflessness for Jims sake ",
+                "bert_score": 0.8594481945037842
+            },
+            {
+                "qid": "911232001",
+                "query": "How does Dellas financial struggle in  The Gift of the Magi  create a conflict between her love for Jim and her desire to give him a meaningful present ",
+                "bert_score": 0.8577732443809509
+            },
+            {
+                "qid": "911232000",
+                "query": "In  The Gift of the Magi , what internal conflict does Della experience when deciding whether to sell her most prized possession to buy Jim a Christmas gift ",
+                "bert_score": 0.8507165312767029
+            }
+        ]
+    },
+    "914916": {
+        "query": "what type of tissue are bronchioles",
+        "specific_queries": [
+            {
+                "qid": "914916000",
+                "query": "In human anatomy, what specific type of epithelial tissue lines the bronchioles, and how does it differ from the tissue in the trachea ",
+                "bert_score": 0.8853100538253784
+            },
+            {
+                "qid": "914916003",
+                "query": "When comparing the bronchi and bronchioles, what type of tissue characterizes bronchioles, and how does this contribute to their role in the lower respiratory tract ",
+                "bert_score": 0.8838785290718079
+            },
+            {
+                "qid": "914916001",
+                "query": "For a medical student studying respiratory histology, what type of tissue composes the walls of bronchioles, and why is this important for gas exchange ",
+                "bert_score": 0.8788136839866638
+            },
+            {
+                "qid": "914916004",
+                "query": "In veterinary anatomy, what type of tissue makes up the bronchioles in small mammals like rodents, and are there any key differences from human bronchiolar tissue ",
+                "bert_score": 0.8726933598518372
+            },
+            {
+                "qid": "914916002",
+                "query": "In cases of chronic bronchitis, how does the tissue structure of bronchioles change compared to healthy bronchioles, and what type of tissue is primarily affected ",
+                "bert_score": 0.8724753856658936
+            }
+        ]
+    },
+    "938400": {
+        "query": "when did family feud come out",
+        "specific_queries": [
+            {
+                "qid": "938400003",
+                "query": "When was  Family Feud  created, and who was the original host of the show when it debuted ",
+                "bert_score": 0.8549442887306213
+            },
+            {
+                "qid": "938400004",
+                "query": "What was the launch date of  Family Feud  in the UK, and did it follow the same rules as the American version ",
+                "bert_score": 0.8539407849311829
+            },
+            {
+                "qid": "938400001",
+                "query": "When did the Australian version of  Family Feud  premiere, and how did it differ from the U S  format ",
+                "bert_score": 0.8527900576591492
+            },
+            {
+                "qid": "938400002",
+                "query": "In what year did the modern revival of  Family Feud , hosted by Steve Harvey, first air on television ",
+                "bert_score": 0.8463283777236938
+            },
+            {
+                "qid": "938400000",
+                "query": "What was the original release date of the  Family Feud  game show in the United States, and which network first aired it ",
+                "bert_score": 0.8407742381095886
+            }
+        ]
+    },
+    "940547": {
+        "query": "when did rock n roll begin",
+        "specific_queries": [
+            {
+                "qid": "940547001",
+                "query": "When did rock n roll first gain mainstream popularity in the 1950s, and how did radio stations influence its spread ",
+                "bert_score": 0.9203958511352539
+            },
+            {
+                "qid": "940547004",
+                "query": "How did the post WWII era shape the origins of rock n roll, and which specific decade saw its commercial breakthrough ",
+                "bert_score": 0.9085371494293213
+            },
+            {
+                "qid": "940547002",
+                "query": "Historically, when did the term  rock n roll  start being used to describe the music genre, and what cultural shifts contributed to its rise ",
+                "bert_score": 0.8980000615119934
+            },
+            {
+                "qid": "940547003",
+                "query": "What were the key events or recordings in the mid 20th century that marked the beginning of rock n roll as a distinct genre from rhythm and blues ",
+                "bert_score": 0.892914354801178
+            },
+            {
+                "qid": "940547000",
+                "query": "What year is widely considered the birth of rock n roll in the United States, and which early artists were pivotal in its emergence ",
+                "bert_score": 0.8837546110153198
+            }
+        ]
+    },
+    "997622": {
+        "query": "where is the show shameless filmed",
+        "specific_queries": [
+            {
+                "qid": "997622001",
+                "query": "Where was the original UK version of  Shameless  filmed, and how do the filming locations compare to the US adaptations settings ",
+                "bert_score": 0.8810551762580872
+            },
+            {
+                "qid": "997622004",
+                "query": "How did the filming locations of  Shameless  change across seasons, particularly after the Gallagher family moved out of the South Side house in later episodes ",
+                "bert_score": 0.859383225440979
+            },
+            {
+                "qid": "997622000",
+                "query": "In which Chicago neighborhoods were the exterior scenes of  Shameless   US version  primarily filmed, and are those locations open to public visits ",
+                "bert_score": 0.8521287441253662
+            },
+            {
+                "qid": "997622002",
+                "query": "For someone planning a  Shameless  filming location tour in Los Angeles, which key spots from the show should be included, and are any now repurposed or demolished ",
+                "bert_score": 0.8332686424255371
+            },
+            {
+                "qid": "997622003",
+                "query": "Were any scenes from  Shameless   US  filmed outside of Illinois, such as in other states or on studio lots, and if so, which episodes featured those locations ",
+                "bert_score": 0.8258318305015564
+            }
+        ]
+    }
+}

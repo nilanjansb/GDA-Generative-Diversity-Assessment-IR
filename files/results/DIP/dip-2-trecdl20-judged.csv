@@ -1,0 +1,649 @@
+,qid,docno,query,rank,score
+0,1030303,8726436,who is aziz hashim,0,120.0
+1,1030303,8726433,who is aziz hashim,1,60.0
+2,1030303,1205720,who is aziz hashim,2,40.0
+3,1030303,8192997,who is aziz hashim,3,30.0
+4,1030303,5983599,who is aziz hashim,4,24.0
+5,1030303,4179453,who is aziz hashim,5,20.0
+6,1030303,820759,who is aziz hashim,6,17.142857142857142
+7,1030303,8582034,who is aziz hashim,7,15.0
+8,1030303,4707550,who is aziz hashim,8,13.333333333333334
+9,1030303,6769831,who is aziz hashim,9,12.0
+10,1030303,4035609,who is aziz hashim,10,10.909090909090908
+11,1030303,6594900,who is aziz hashim,11,10.0
+12,1037496,7766587,who is rep scalise,0,120.0
+13,1037496,4760912,who is rep scalise,1,60.0
+14,1037496,4174378,who is rep scalise,2,40.0
+15,1037496,4436444,who is rep scalise,3,30.0
+16,1037496,3725934,who is rep scalise,4,24.0
+17,1037496,2725825,who is rep scalise,5,20.0
+18,1037496,2724686,who is rep scalise,6,17.142857142857142
+19,1037496,7658843,who is rep scalise,7,15.0
+20,1037496,8225140,who is rep scalise,8,13.333333333333334
+21,1037496,4847252,who is rep scalise,9,12.0
+22,1037496,7766583,who is rep scalise,10,10.909090909090908
+23,1037496,2871530,who is rep scalise,11,10.0
+24,1043135,8696952,who killed nicholas ii of russia,0,120.0
+25,1043135,650642,who killed nicholas ii of russia,1,60.0
+26,1043135,1727793,who killed nicholas ii of russia,2,40.0
+27,1043135,2664995,who killed nicholas ii of russia,3,30.0
+28,1043135,2664993,who killed nicholas ii of russia,4,24.0
+29,1043135,1845636,who killed nicholas ii of russia,5,20.0
+30,1043135,650643,who killed nicholas ii of russia,6,17.142857142857142
+31,1043135,2664990,who killed nicholas ii of russia,7,15.0
+32,1043135,6542161,who killed nicholas ii of russia,8,13.333333333333334
+33,1043135,6542159,who killed nicholas ii of russia,9,12.0
+34,1043135,7137848,who killed nicholas ii of russia,10,10.909090909090908
+35,1043135,5262288,who killed nicholas ii of russia,11,10.0
+36,1051399,2845499,who sings monk theme song,0,120.0
+37,1051399,7848674,who sings monk theme song,1,60.0
+38,1051399,2866978,who sings monk theme song,2,40.0
+39,1051399,4084314,who sings monk theme song,3,30.0
+40,1051399,3057965,who sings monk theme song,4,24.0
+41,1051399,3599718,who sings monk theme song,5,20.0
+42,1051399,8397141,who sings monk theme song,6,17.142857142857142
+43,1051399,4586282,who sings monk theme song,7,15.0
+44,1051399,4911207,who sings monk theme song,8,13.333333333333334
+45,1051399,2379449,who sings monk theme song,9,12.0
+46,1051399,4426188,who sings monk theme song,10,10.909090909090908
+47,1051399,69819,who sings monk theme song,11,10.0
+48,1064670,8680901,why do hunters pattern their shotguns,0,120.0
+49,1064670,8680905,why do hunters pattern their shotguns,1,60.0
+50,1064670,5122181,why do hunters pattern their shotguns,2,40.0
+51,1064670,816344,why do hunters pattern their shotguns,3,30.0
+52,1064670,6175225,why do hunters pattern their shotguns,4,24.0
+53,1064670,7086619,why do hunters pattern their shotguns,5,20.0
+54,1064670,6038320,why do hunters pattern their shotguns,6,17.142857142857142
+55,1064670,8734273,why do hunters pattern their shotguns,7,15.0
+56,1064670,3622378,why do hunters pattern their shotguns,8,13.333333333333334
+57,1064670,8778420,why do hunters pattern their shotguns,9,12.0
+58,1064670,8546960,why do hunters pattern their shotguns,10,10.909090909090908
+59,1064670,4419473,why do hunters pattern their shotguns,11,10.0
+60,1071750,8698268,why is pete rose banned from hall of fame,0,120.0
+61,1071750,3928913,why is pete rose banned from hall of fame,1,60.0
+62,1071750,8698273,why is pete rose banned from hall of fame,2,40.0
+63,1071750,8698272,why is pete rose banned from hall of fame,3,30.0
+64,1071750,4717401,why is pete rose banned from hall of fame,4,24.0
+65,1071750,8378388,why is pete rose banned from hall of fame,5,20.0
+66,1071750,8698275,why is pete rose banned from hall of fame,6,17.142857142857142
+67,1071750,8378385,why is pete rose banned from hall of fame,7,15.0
+68,1071750,8698271,why is pete rose banned from hall of fame,8,13.333333333333334
+69,1071750,8378387,why is pete rose banned from hall of fame,9,12.0
+70,1071750,8698269,why is pete rose banned from hall of fame,10,10.909090909090908
+71,1071750,8698274,why is pete rose banned from hall of fame,11,10.0
+72,1105792,8201618,define geon,0,120.0
+73,1105792,8201611,define geon,1,60.0
+74,1105792,324177,define geon,2,40.0
+75,1105792,8324531,define geon,3,30.0
+76,1105792,2989321,define geon,4,24.0
+77,1105792,771745,define geon,5,20.0
+78,1105792,2040165,define geon,6,17.142857142857142
+79,1105792,2040170,define geon,7,15.0
+80,1105792,827169,define geon,8,13.333333333333334
+81,1105792,3223808,define geon,9,12.0
+82,1105792,6906765,define geon,10,10.909090909090908
+83,1105792,3113367,define geon,11,10.0
+84,1106979,8190137,define pareto chart in statistics,0,120.0
+85,1106979,8190140,define pareto chart in statistics,1,60.0
+86,1106979,6221485,define pareto chart in statistics,2,40.0
+87,1106979,6221494,define pareto chart in statistics,3,30.0
+88,1106979,1712245,define pareto chart in statistics,4,24.0
+89,1106979,8190135,define pareto chart in statistics,5,20.0
+90,1106979,2306620,define pareto chart in statistics,6,17.142857142857142
+91,1106979,8190136,define pareto chart in statistics,7,15.0
+92,1106979,3290651,define pareto chart in statistics,8,13.333333333333334
+93,1106979,8190133,define pareto chart in statistics,9,12.0
+94,1106979,2496608,define pareto chart in statistics,10,10.909090909090908
+95,1106979,8190138,define pareto chart in statistics,11,10.0
+96,1108651,8175412,what the best way to get clothes white,0,120.0
+97,1108651,6058576,what the best way to get clothes white,1,60.0
+98,1108651,4055472,what the best way to get clothes white,2,40.0
+99,1108651,7080155,what the best way to get clothes white,3,30.0
+100,1108651,5777988,what the best way to get clothes white,4,24.0
+101,1108651,6099893,what the best way to get clothes white,5,20.0
+102,1108651,460422,what the best way to get clothes white,6,17.142857142857142
+103,1108651,1403365,what the best way to get clothes white,7,15.0
+104,1108651,8793738,what the best way to get clothes white,8,13.333333333333334
+105,1108651,8256433,what the best way to get clothes white,9,12.0
+106,1108651,5028652,what the best way to get clothes white,10,10.909090909090908
+107,1108651,3924219,what the best way to get clothes white,11,10.0
+108,1109707,1911564,what medium do radio waves travel through,0,120.0
+109,1109707,4122615,what medium do radio waves travel through,1,60.0
+110,1109707,8363281,what medium do radio waves travel through,2,40.0
+111,1109707,5030442,what medium do radio waves travel through,3,30.0
+112,1109707,3617465,what medium do radio waves travel through,4,24.0
+113,1109707,5740304,what medium do radio waves travel through,5,20.0
+114,1109707,6752975,what medium do radio waves travel through,6,17.142857142857142
+115,1109707,3039465,what medium do radio waves travel through,7,15.0
+116,1109707,4772158,what medium do radio waves travel through,8,13.333333333333334
+117,1109707,3039462,what medium do radio waves travel through,9,12.0
+118,1109707,4044432,what medium do radio waves travel through,10,10.909090909090908
+119,1109707,8679294,what medium do radio waves travel through,11,10.0
+120,1110678,8155914,what is the un fao,0,120.0
+121,1110678,4562240,what is the un fao,1,60.0
+122,1110678,216972,what is the un fao,2,40.0
+123,1110678,6975878,what is the un fao,3,30.0
+124,1110678,3962648,what is the un fao,4,24.0
+125,1110678,5495156,what is the un fao,5,20.0
+126,1110678,3998066,what is the un fao,6,17.142857142857142
+127,1110678,7805538,what is the un fao,7,15.0
+128,1110678,1361923,what is the un fao,8,13.333333333333334
+129,1110678,1575543,what is the un fao,9,12.0
+130,1110678,1273674,what is the un fao,10,10.909090909090908
+131,1110678,1273669,what is the un fao,11,10.0
+132,1113256,7561115,what is reba mcentire s net worth,0,120.0
+133,1113256,7561120,what is reba mcentire s net worth,1,60.0
+134,1113256,8130528,what is reba mcentire s net worth,2,40.0
+135,1113256,8130530,what is reba mcentire s net worth,3,30.0
+136,1113256,7843132,what is reba mcentire s net worth,4,24.0
+137,1113256,7843129,what is reba mcentire s net worth,5,20.0
+138,1113256,8130535,what is reba mcentire s net worth,6,17.142857142857142
+139,1113256,7561113,what is reba mcentire s net worth,7,15.0
+140,1113256,2925540,what is reba mcentire s net worth,8,13.333333333333334
+141,1113256,2925543,what is reba mcentire s net worth,9,12.0
+142,1113256,5365817,what is reba mcentire s net worth,10,10.909090909090908
+143,1113256,7561111,what is reba mcentire s net worth,11,10.0
+144,1115210,8111887,what is chaff and flare,0,120.0
+145,1115210,8111878,what is chaff and flare,1,60.0
+146,1115210,138607,what is chaff and flare,2,40.0
+147,1115210,8111879,what is chaff and flare,3,30.0
+148,1115210,1996522,what is chaff and flare,4,24.0
+149,1115210,2859459,what is chaff and flare,5,20.0
+150,1115210,4781712,what is chaff and flare,6,17.142857142857142
+151,1115210,7132466,what is chaff and flare,7,15.0
+152,1115210,3689359,what is chaff and flare,8,13.333333333333334
+153,1115210,8111886,what is chaff and flare,9,12.0
+154,1115210,8111880,what is chaff and flare,10,10.909090909090908
+155,1115210,6533495,what is chaff and flare,11,10.0
+156,1116380,5104772,what is a nonconformity earth science,0,120.0
+157,1116380,521341,what is a nonconformity earth science,1,60.0
+158,1116380,8100542,what is a nonconformity earth science,2,40.0
+159,1116380,8100545,what is a nonconformity earth science,3,30.0
+160,1116380,283262,what is a nonconformity earth science,4,24.0
+161,1116380,283266,what is a nonconformity earth science,5,20.0
+162,1116380,1264746,what is a nonconformity earth science,6,17.142857142857142
+163,1116380,8699528,what is a nonconformity earth science,7,15.0
+164,1116380,6960324,what is a nonconformity earth science,8,13.333333333333334
+165,1116380,4059257,what is a nonconformity earth science,9,12.0
+166,1116380,1537447,what is a nonconformity earth science,10,10.909090909090908
+167,1116380,2960678,what is a nonconformity earth science,11,10.0
+168,1121353,8053113,what can you do about discrimination in the workplace in oklahoma city,0,120.0
+169,1121353,8053117,what can you do about discrimination in the workplace in oklahoma city,1,60.0
+170,1121353,2797959,what can you do about discrimination in the workplace in oklahoma city,2,40.0
+171,1121353,7171765,what can you do about discrimination in the workplace in oklahoma city,3,30.0
+172,1121353,4249415,what can you do about discrimination in the workplace in oklahoma city,4,24.0
+173,1121353,6782885,what can you do about discrimination in the workplace in oklahoma city,5,20.0
+174,1121353,6751346,what can you do about discrimination in the workplace in oklahoma city,6,17.142857142857142
+175,1121353,6751341,what can you do about discrimination in the workplace in oklahoma city,7,15.0
+176,1121353,4894347,what can you do about discrimination in the workplace in oklahoma city,8,13.333333333333334
+177,1121353,1791221,what can you do about discrimination in the workplace in oklahoma city,9,12.0
+178,1121353,8636198,what can you do about discrimination in the workplace in oklahoma city,10,10.909090909090908
+179,1121353,8671649,what can you do about discrimination in the workplace in oklahoma city,11,10.0
+180,1122767,5877500,what amino produces carnitine,0,120.0
+181,1122767,6179209,what amino produces carnitine,1,60.0
+182,1122767,1901639,what amino produces carnitine,2,40.0
+183,1122767,2779187,what amino produces carnitine,3,30.0
+184,1122767,7863109,what amino produces carnitine,4,24.0
+185,1122767,6179213,what amino produces carnitine,5,20.0
+186,1122767,4784605,what amino produces carnitine,6,17.142857142857142
+187,1122767,2019367,what amino produces carnitine,7,15.0
+188,1122767,884952,what amino produces carnitine,8,13.333333333333334
+189,1122767,4919643,what amino produces carnitine,9,12.0
+190,1122767,1358269,what amino produces carnitine,10,10.909090909090908
+191,1122767,7517115,what amino produces carnitine,11,10.0
+192,1127540,8726956,meaning of shebang,0,120.0
+193,1127540,8726961,meaning of shebang,1,60.0
+194,1127540,952453,meaning of shebang,2,40.0
+195,1127540,1460500,meaning of shebang,3,30.0
+196,1127540,2082139,meaning of shebang,4,24.0
+197,1127540,2044370,meaning of shebang,5,20.0
+198,1127540,8136117,meaning of shebang,6,17.142857142857142
+199,1127540,1212988,meaning of shebang,7,15.0
+200,1127540,8726959,meaning of shebang,8,13.333333333333334
+201,1127540,8726954,meaning of shebang,9,12.0
+202,1127540,2044372,meaning of shebang,10,10.909090909090908
+203,1127540,2044368,meaning of shebang,11,10.0
+204,1131069,8432050,how many sons robert kraft has,0,120.0
+205,1131069,8432048,how many sons robert kraft has,1,60.0
+206,1131069,6661248,how many sons robert kraft has,2,40.0
+207,1131069,7275756,how many sons robert kraft has,3,30.0
+208,1131069,8432054,how many sons robert kraft has,4,24.0
+209,1131069,1780963,how many sons robert kraft has,5,20.0
+210,1131069,1780967,how many sons robert kraft has,6,17.142857142857142
+211,1131069,1780970,how many sons robert kraft has,7,15.0
+212,1131069,7943849,how many sons robert kraft has,8,13.333333333333334
+213,1131069,1780971,how many sons robert kraft has,9,12.0
+214,1131069,6907805,how many sons robert kraft has,10,10.909090909090908
+215,1131069,6907809,how many sons robert kraft has,11,10.0
+216,1132532,23966,average annual income data analyst,0,120.0
+217,1132532,6716842,average annual income data analyst,1,60.0
+218,1132532,4437760,average annual income data analyst,2,40.0
+219,1132532,6653839,average annual income data analyst,3,30.0
+220,1132532,6304423,average annual income data analyst,4,24.0
+221,1132532,435477,average annual income data analyst,5,20.0
+222,1132532,632812,average annual income data analyst,6,17.142857142857142
+223,1132532,71337,average annual income data analyst,7,15.0
+224,1132532,7518236,average annual income data analyst,8,13.333333333333334
+225,1132532,6189369,average annual income data analyst,9,12.0
+226,1132532,6101688,average annual income data analyst,10,10.909090909090908
+227,1132532,1441665,average annual income data analyst,11,10.0
+228,1133579,4931644,how does granulation tissue start,0,120.0
+229,1133579,8220878,how does granulation tissue start,1,60.0
+230,1133579,8519608,how does granulation tissue start,2,40.0
+231,1133579,4293105,how does granulation tissue start,3,30.0
+232,1133579,7712737,how does granulation tissue start,4,24.0
+233,1133579,4943287,how does granulation tissue start,5,20.0
+234,1133579,4057642,how does granulation tissue start,6,17.142857142857142
+235,1133579,2130044,how does granulation tissue start,7,15.0
+236,1133579,2130046,how does granulation tissue start,8,13.333333333333334
+237,1133579,2180173,how does granulation tissue start,9,12.0
+238,1133579,5107924,how does granulation tissue start,10,10.909090909090908
+239,1133579,5940953,how does granulation tissue start,11,10.0
+240,1136043,8728071,difference between a hotel and motel,0,120.0
+241,1136043,8728069,difference between a hotel and motel,1,60.0
+242,1136043,1416810,difference between a hotel and motel,2,40.0
+243,1136043,1072999,difference between a hotel and motel,3,30.0
+244,1136043,2054332,difference between a hotel and motel,4,24.0
+245,1136043,2054326,difference between a hotel and motel,5,20.0
+246,1136043,4610353,difference between a hotel and motel,6,17.142857142857142
+247,1136043,5153990,difference between a hotel and motel,7,15.0
+248,1136043,3439931,difference between a hotel and motel,8,13.333333333333334
+249,1136043,1776590,difference between a hotel and motel,9,12.0
+250,1136043,2067994,difference between a hotel and motel,10,10.909090909090908
+251,1136043,7694435,difference between a hotel and motel,11,10.0
+252,1136047,8724032,difference between a company s strategy and business model is,0,120.0
+253,1136047,8724031,difference between a company s strategy and business model is,1,60.0
+254,1136047,5554010,difference between a company s strategy and business model is,2,40.0
+255,1136047,7136490,difference between a company s strategy and business model is,3,30.0
+256,1136047,7100573,difference between a company s strategy and business model is,4,24.0
+257,1136047,4388503,difference between a company s strategy and business model is,5,20.0
+258,1136047,6645100,difference between a company s strategy and business model is,6,17.142857142857142
+259,1136047,1249691,difference between a company s strategy and business model is,7,15.0
+260,1136047,1404322,difference between a company s strategy and business model is,8,13.333333333333334
+261,1136047,1404326,difference between a company s strategy and business model is,9,12.0
+262,1136047,7009397,difference between a company s strategy and business model is,10,10.909090909090908
+263,1136047,2936342,difference between a company s strategy and business model is,11,10.0
+264,1136962,6185711,why did the ancient egyptians call their land kemet or black land,0,120.0
+265,1136962,7631079,why did the ancient egyptians call their land kemet or black land,1,60.0
+266,1136962,2481400,why did the ancient egyptians call their land kemet or black land,2,40.0
+267,1136962,5167251,why did the ancient egyptians call their land kemet or black land,3,30.0
+268,1136962,596001,why did the ancient egyptians call their land kemet or black land,4,24.0
+269,1136962,6185714,why did the ancient egyptians call their land kemet or black land,5,20.0
+270,1136962,3348372,why did the ancient egyptians call their land kemet or black land,6,17.142857142857142
+271,1136962,4088981,why did the ancient egyptians call their land kemet or black land,7,15.0
+272,1136962,5414508,why did the ancient egyptians call their land kemet or black land,8,13.333333333333334
+273,1136962,6906422,why did the ancient egyptians call their land kemet or black land,9,12.0
+274,1136962,6185717,why did the ancient egyptians call their land kemet or black land,10,10.909090909090908
+275,1136962,8336574,why did the ancient egyptians call their land kemet or black land,11,10.0
+276,118440,1445681,define bmt medical,0,120.0
+277,118440,6750547,define bmt medical,1,60.0
+278,118440,1728730,define bmt medical,2,40.0
+279,118440,702055,define bmt medical,3,30.0
+280,118440,1323064,define bmt medical,4,24.0
+281,118440,2504007,define bmt medical,5,20.0
+282,118440,8527723,define bmt medical,6,17.142857142857142
+283,118440,6802137,define bmt medical,7,15.0
+284,118440,1964632,define bmt medical,8,13.333333333333334
+285,118440,7646023,define bmt medical,9,12.0
+286,118440,8197938,define bmt medical,10,10.909090909090908
+287,118440,1859579,define bmt medical,11,10.0
+288,121171,8260192,define etruscans,0,120.0
+289,121171,259436,define etruscans,1,60.0
+290,121171,4167917,define etruscans,2,40.0
+291,121171,2158592,define etruscans,3,30.0
+292,121171,2631824,define etruscans,4,24.0
+293,121171,2631826,define etruscans,5,20.0
+294,121171,6503895,define etruscans,6,17.142857142857142
+295,121171,6503899,define etruscans,7,15.0
+296,121171,6776589,define etruscans,8,13.333333333333334
+297,121171,5712252,define etruscans,9,12.0
+298,121171,3812019,define etruscans,10,10.909090909090908
+299,121171,5881046,define etruscans,11,10.0
+300,135802,8692623,definition of laudable,0,120.0
+301,135802,8692619,definition of laudable,1,60.0
+302,135802,5290790,definition of laudable,2,40.0
+303,135802,7613760,definition of laudable,3,30.0
+304,135802,4563365,definition of laudable,4,24.0
+305,135802,3383066,definition of laudable,5,20.0
+306,135802,4377226,definition of laudable,6,17.142857142857142
+307,135802,1424545,definition of laudable,7,15.0
+308,135802,3551132,definition of laudable,8,13.333333333333334
+309,135802,5828998,definition of laudable,9,12.0
+310,135802,5310878,definition of laudable,10,10.909090909090908
+311,135802,3257639,definition of laudable,11,10.0
+312,141630,5607938,describe how muscles and bones work together to produce movement,0,120.0
+313,141630,8319991,describe how muscles and bones work together to produce movement,1,60.0
+314,141630,4968979,describe how muscles and bones work together to produce movement,2,40.0
+315,141630,1167045,describe how muscles and bones work together to produce movement,3,30.0
+316,141630,7718087,describe how muscles and bones work together to produce movement,4,24.0
+317,141630,5338858,describe how muscles and bones work together to produce movement,5,20.0
+318,141630,6589487,describe how muscles and bones work together to produce movement,6,17.142857142857142
+319,141630,7555089,describe how muscles and bones work together to produce movement,7,15.0
+320,141630,3602864,describe how muscles and bones work together to produce movement,8,13.333333333333334
+321,141630,1249517,describe how muscles and bones work together to produce movement,9,12.0
+322,141630,8366018,describe how muscles and bones work together to produce movement,10,10.909090909090908
+323,141630,5992658,describe how muscles and bones work together to produce movement,11,10.0
+324,156498,5606985,do google docs auto save,0,120.0
+325,156498,4273412,do google docs auto save,1,60.0
+326,156498,104803,do google docs auto save,2,40.0
+327,156498,1663169,do google docs auto save,3,30.0
+328,156498,3397582,do google docs auto save,4,24.0
+329,156498,3397578,do google docs auto save,5,20.0
+330,156498,5230808,do google docs auto save,6,17.142857142857142
+331,156498,5230812,do google docs auto save,7,15.0
+332,156498,3852370,do google docs auto save,8,13.333333333333334
+333,156498,4273410,do google docs auto save,9,12.0
+334,156498,5662325,do google docs auto save,10,10.909090909090908
+335,156498,879754,do google docs auto save,11,10.0
+336,169208,4859433,does mississippi have an income tax,0,120.0
+337,169208,4859432,does mississippi have an income tax,1,60.0
+338,169208,8383470,does mississippi have an income tax,2,40.0
+339,169208,8817709,does mississippi have an income tax,3,30.0
+340,169208,4814579,does mississippi have an income tax,4,24.0
+341,169208,4814581,does mississippi have an income tax,5,20.0
+342,169208,4663277,does mississippi have an income tax,6,17.142857142857142
+343,169208,6145937,does mississippi have an income tax,7,15.0
+344,169208,3851344,does mississippi have an income tax,8,13.333333333333334
+345,169208,3715860,does mississippi have an income tax,9,12.0
+346,169208,4762142,does mississippi have an income tax,10,10.909090909090908
+347,169208,4762134,does mississippi have an income tax,11,10.0
+348,174463,8304458,dog day afternoon meaning,0,120.0
+349,174463,7089630,dog day afternoon meaning,1,60.0
+350,174463,8304451,dog day afternoon meaning,2,40.0
+351,174463,8244307,dog day afternoon meaning,3,30.0
+352,174463,7089624,dog day afternoon meaning,4,24.0
+353,174463,8304457,dog day afternoon meaning,5,20.0
+354,174463,7457140,dog day afternoon meaning,6,17.142857142857142
+355,174463,8040834,dog day afternoon meaning,7,15.0
+356,174463,470713,dog day afternoon meaning,8,13.333333333333334
+357,174463,3057395,dog day afternoon meaning,9,12.0
+358,174463,6094017,dog day afternoon meaning,10,10.909090909090908
+359,174463,6718987,dog day afternoon meaning,11,10.0
+360,23849,2647769,are naturalization records public information,0,120.0
+361,23849,8010561,are naturalization records public information,1,60.0
+362,23849,4778304,are naturalization records public information,2,40.0
+363,23849,5942809,are naturalization records public information,3,30.0
+364,23849,8336161,are naturalization records public information,4,24.0
+365,23849,6688735,are naturalization records public information,5,20.0
+366,23849,7619071,are naturalization records public information,6,17.142857142857142
+367,23849,7859368,are naturalization records public information,7,15.0
+368,23849,7845075,are naturalization records public information,8,13.333333333333334
+369,23849,7557694,are naturalization records public information,9,12.0
+370,23849,8810596,are naturalization records public information,10,10.909090909090908
+371,23849,7314865,are naturalization records public information,11,10.0
+372,258062,8694161,how long does it take to remove wisdom tooth,0,120.0
+373,258062,2707010,how long does it take to remove wisdom tooth,1,60.0
+374,258062,4074136,how long does it take to remove wisdom tooth,2,40.0
+375,258062,4911110,how long does it take to remove wisdom tooth,3,30.0
+376,258062,8448356,how long does it take to remove wisdom tooth,4,24.0
+377,258062,5627691,how long does it take to remove wisdom tooth,5,20.0
+378,258062,7335250,how long does it take to remove wisdom tooth,6,17.142857142857142
+379,258062,4911112,how long does it take to remove wisdom tooth,7,15.0
+380,258062,7344533,how long does it take to remove wisdom tooth,8,13.333333333333334
+381,258062,3132005,how long does it take to remove wisdom tooth,9,12.0
+382,258062,8694166,how long does it take to remove wisdom tooth,10,10.909090909090908
+383,258062,8311084,how long does it take to remove wisdom tooth,11,10.0
+384,324585,7941125,how much money do motivational speakers make,0,120.0
+385,324585,6480421,how much money do motivational speakers make,1,60.0
+386,324585,4435050,how much money do motivational speakers make,2,40.0
+387,324585,4425003,how much money do motivational speakers make,3,30.0
+388,324585,7728333,how much money do motivational speakers make,4,24.0
+389,324585,8500121,how much money do motivational speakers make,5,20.0
+390,324585,8160765,how much money do motivational speakers make,6,17.142857142857142
+391,324585,8331783,how much money do motivational speakers make,7,15.0
+392,324585,4892907,how much money do motivational speakers make,8,13.333333333333334
+393,324585,8310496,how much money do motivational speakers make,9,12.0
+394,324585,1536995,how much money do motivational speakers make,10,10.909090909090908
+395,324585,685630,how much money do motivational speakers make,11,10.0
+396,330975,3297860,how much would it cost to install my own wind turbine,0,120.0
+397,330975,233946,how much would it cost to install my own wind turbine,1,60.0
+398,330975,4392145,how much would it cost to install my own wind turbine,2,40.0
+399,330975,5190216,how much would it cost to install my own wind turbine,3,30.0
+400,330975,5557976,how much would it cost to install my own wind turbine,4,24.0
+401,330975,5393804,how much would it cost to install my own wind turbine,5,20.0
+402,330975,1506672,how much would it cost to install my own wind turbine,6,17.142857142857142
+403,330975,6961265,how much would it cost to install my own wind turbine,7,15.0
+404,330975,5558822,how much would it cost to install my own wind turbine,8,13.333333333333334
+405,330975,4108178,how much would it cost to install my own wind turbine,9,12.0
+406,330975,3960211,how much would it cost to install my own wind turbine,10,10.909090909090908
+407,330975,8319765,how much would it cost to install my own wind turbine,11,10.0
+408,332593,8434873,how often to button quail lay eggs,0,120.0
+409,332593,1650687,how often to button quail lay eggs,1,60.0
+410,332593,2277458,how often to button quail lay eggs,2,40.0
+411,332593,682926,how often to button quail lay eggs,3,30.0
+412,332593,6765227,how often to button quail lay eggs,4,24.0
+413,332593,4023721,how often to button quail lay eggs,5,20.0
+414,332593,1539776,how often to button quail lay eggs,6,17.142857142857142
+415,332593,931415,how often to button quail lay eggs,7,15.0
+416,332593,3127492,how often to button quail lay eggs,8,13.333333333333334
+417,332593,45440,how often to button quail lay eggs,9,12.0
+418,332593,45431,how often to button quail lay eggs,10,10.909090909090908
+419,332593,2933805,how often to button quail lay eggs,11,10.0
+420,336901,8130980,how old is vanessa redgrave,0,120.0
+421,336901,8528677,how old is vanessa redgrave,1,60.0
+422,336901,3646550,how old is vanessa redgrave,2,40.0
+423,336901,7836258,how old is vanessa redgrave,3,30.0
+424,336901,4268573,how old is vanessa redgrave,4,24.0
+425,336901,5164334,how old is vanessa redgrave,5,20.0
+426,336901,6725185,how old is vanessa redgrave,6,17.142857142857142
+427,336901,5796333,how old is vanessa redgrave,7,15.0
+428,336901,8528678,how old is vanessa redgrave,8,13.333333333333334
+429,336901,4028521,how old is vanessa redgrave,9,12.0
+430,336901,2739554,how old is vanessa redgrave,10,10.909090909090908
+431,336901,1778288,how old is vanessa redgrave,11,10.0
+432,390360,604111,ia suffix meaning,0,120.0
+433,390360,8630614,ia suffix meaning,1,60.0
+434,390360,6321651,ia suffix meaning,2,40.0
+435,390360,6069450,ia suffix meaning,3,30.0
+436,390360,6179319,ia suffix meaning,4,24.0
+437,390360,7186643,ia suffix meaning,5,20.0
+438,390360,7679050,ia suffix meaning,6,17.142857142857142
+439,390360,2203875,ia suffix meaning,7,15.0
+440,390360,4432750,ia suffix meaning,8,13.333333333333334
+441,390360,1469393,ia suffix meaning,9,12.0
+442,390360,253415,ia suffix meaning,10,10.909090909090908
+443,390360,3822601,ia suffix meaning,11,10.0
+444,405163,7622492,is caffeine an narcotic,0,120.0
+445,405163,978353,is caffeine an narcotic,1,60.0
+446,405163,2322586,is caffeine an narcotic,2,40.0
+447,405163,7323512,is caffeine an narcotic,3,30.0
+448,405163,3803814,is caffeine an narcotic,4,24.0
+449,405163,7462592,is caffeine an narcotic,5,20.0
+450,405163,7844309,is caffeine an narcotic,6,17.142857142857142
+451,405163,1125567,is caffeine an narcotic,7,15.0
+452,405163,5447421,is caffeine an narcotic,8,13.333333333333334
+453,405163,7951786,is caffeine an narcotic,9,12.0
+454,405163,272951,is caffeine an narcotic,10,10.909090909090908
+455,405163,8456921,is caffeine an narcotic,11,10.0
+456,42255,8746197,average salary for dental hygienist in nebraska,0,120.0
+457,42255,8746189,average salary for dental hygienist in nebraska,1,60.0
+458,42255,153806,average salary for dental hygienist in nebraska,2,40.0
+459,42255,1967916,average salary for dental hygienist in nebraska,3,30.0
+460,42255,5823922,average salary for dental hygienist in nebraska,4,24.0
+461,42255,8372967,average salary for dental hygienist in nebraska,5,20.0
+462,42255,6159642,average salary for dental hygienist in nebraska,6,17.142857142857142
+463,42255,7123388,average salary for dental hygienist in nebraska,7,15.0
+464,42255,8746196,average salary for dental hygienist in nebraska,8,13.333333333333334
+465,42255,7360527,average salary for dental hygienist in nebraska,9,12.0
+466,42255,7270414,average salary for dental hygienist in nebraska,10,10.909090909090908
+467,42255,857479,average salary for dental hygienist in nebraska,11,10.0
+468,47210,2546005,average wedding dress alteration cost,0,120.0
+469,47210,2545998,average wedding dress alteration cost,1,60.0
+470,47210,5207329,average wedding dress alteration cost,2,40.0
+471,47210,890232,average wedding dress alteration cost,3,30.0
+472,47210,5219853,average wedding dress alteration cost,4,24.0
+473,47210,4748993,average wedding dress alteration cost,5,20.0
+474,47210,5787617,average wedding dress alteration cost,6,17.142857142857142
+475,47210,3112629,average wedding dress alteration cost,7,15.0
+476,47210,3304361,average wedding dress alteration cost,8,13.333333333333334
+477,47210,6168280,average wedding dress alteration cost,9,12.0
+478,47210,4748994,average wedding dress alteration cost,10,10.909090909090908
+479,47210,6168517,average wedding dress alteration cost,11,10.0
+480,555530,7475084,what are best foods to lower cholesterol,0,120.0
+481,555530,1897716,what are best foods to lower cholesterol,1,60.0
+482,555530,8276742,what are best foods to lower cholesterol,2,40.0
+483,555530,4071883,what are best foods to lower cholesterol,3,30.0
+484,555530,6646633,what are best foods to lower cholesterol,4,24.0
+485,555530,264683,what are best foods to lower cholesterol,5,20.0
+486,555530,7766459,what are best foods to lower cholesterol,6,17.142857142857142
+487,555530,1754579,what are best foods to lower cholesterol,7,15.0
+488,555530,8274112,what are best foods to lower cholesterol,8,13.333333333333334
+489,555530,8017546,what are best foods to lower cholesterol,9,12.0
+490,555530,4648746,what are best foods to lower cholesterol,10,10.909090909090908
+491,555530,4448364,what are best foods to lower cholesterol,11,10.0
+492,583468,1675568,what carvedilol used for,0,120.0
+493,583468,2080313,what carvedilol used for,1,60.0
+494,583468,8144446,what carvedilol used for,2,40.0
+495,583468,2124815,what carvedilol used for,3,30.0
+496,583468,8364906,what carvedilol used for,4,24.0
+497,583468,556761,what carvedilol used for,5,20.0
+498,583468,2884627,what carvedilol used for,6,17.142857142857142
+499,583468,6654304,what carvedilol used for,7,15.0
+500,583468,7450717,what carvedilol used for,8,13.333333333333334
+501,583468,6418235,what carvedilol used for,9,12.0
+502,583468,8144448,what carvedilol used for,10,10.909090909090908
+503,583468,1546128,what carvedilol used for,11,10.0
+504,640502,6730887,what does it mean if your tsh is low,0,120.0
+505,640502,6985038,what does it mean if your tsh is low,1,60.0
+506,640502,409318,what does it mean if your tsh is low,2,40.0
+507,640502,3511310,what does it mean if your tsh is low,3,30.0
+508,640502,7153950,what does it mean if your tsh is low,4,24.0
+509,640502,3423597,what does it mean if your tsh is low,5,20.0
+510,640502,4960714,what does it mean if your tsh is low,6,17.142857142857142
+511,640502,3703701,what does it mean if your tsh is low,7,15.0
+512,640502,3911198,what does it mean if your tsh is low,8,13.333333333333334
+513,640502,6913929,what does it mean if your tsh is low,9,12.0
+514,640502,4960721,what does it mean if your tsh is low,10,10.909090909090908
+515,640502,4960713,what does it mean if your tsh is low,11,10.0
+516,67316,6680964,can fever cause miscarriage early pregnancy,0,120.0
+517,67316,1974375,can fever cause miscarriage early pregnancy,1,60.0
+518,67316,813922,can fever cause miscarriage early pregnancy,2,40.0
+519,67316,1345871,can fever cause miscarriage early pregnancy,3,30.0
+520,67316,1963447,can fever cause miscarriage early pregnancy,4,24.0
+521,67316,5911467,can fever cause miscarriage early pregnancy,5,20.0
+522,67316,8312265,can fever cause miscarriage early pregnancy,6,17.142857142857142
+523,67316,5911460,can fever cause miscarriage early pregnancy,7,15.0
+524,67316,8046655,can fever cause miscarriage early pregnancy,8,13.333333333333334
+525,67316,7418438,can fever cause miscarriage early pregnancy,9,12.0
+526,67316,7213447,can fever cause miscarriage early pregnancy,10,10.909090909090908
+527,67316,5163220,can fever cause miscarriage early pregnancy,11,10.0
+528,673670,7257303,what is a alm,0,120.0
+529,673670,2240359,what is a alm,1,60.0
+530,673670,4728281,what is a alm,2,40.0
+531,673670,6796328,what is a alm,3,30.0
+532,673670,4077230,what is a alm,4,24.0
+533,673670,5901759,what is a alm,5,20.0
+534,673670,8790726,what is a alm,6,17.142857142857142
+535,673670,7772630,what is a alm,7,15.0
+536,673670,5603169,what is a alm,8,13.333333333333334
+537,673670,1009104,what is a alm,9,12.0
+538,673670,4217538,what is a alm,10,10.909090909090908
+539,673670,5690803,what is a alm,11,10.0
+540,701453,4330679,what is a statutory deed,0,120.0
+541,701453,4355647,what is a statutory deed,1,60.0
+542,701453,3644276,what is a statutory deed,2,40.0
+543,701453,3644275,what is a statutory deed,3,30.0
+544,701453,7472703,what is a statutory deed,4,24.0
+545,701453,7472700,what is a statutory deed,5,20.0
+546,701453,8626143,what is a statutory deed,6,17.142857142857142
+547,701453,4330671,what is a statutory deed,7,15.0
+548,701453,5709062,what is a statutory deed,8,13.333333333333334
+549,701453,4941521,what is a statutory deed,9,12.0
+550,701453,871170,what is a statutory deed,10,10.909090909090908
+551,701453,7215601,what is a statutory deed,11,10.0
+552,730539,8577877,what is chronometer who invented it,0,120.0
+553,730539,8276218,what is chronometer who invented it,1,60.0
+554,730539,8577878,what is chronometer who invented it,2,40.0
+555,730539,8023172,what is chronometer who invented it,3,30.0
+556,730539,5206038,what is chronometer who invented it,4,24.0
+557,730539,3870063,what is chronometer who invented it,5,20.0
+558,730539,8577881,what is chronometer who invented it,6,17.142857142857142
+559,730539,8276217,what is chronometer who invented it,7,15.0
+560,730539,3303728,what is chronometer who invented it,8,13.333333333333334
+561,730539,2666443,what is chronometer who invented it,9,12.0
+562,730539,6734967,what is chronometer who invented it,10,10.909090909090908
+563,730539,4643932,what is chronometer who invented it,11,10.0
+564,768208,52155,what is mamey,0,120.0
+565,768208,52162,what is mamey,1,60.0
+566,768208,8409798,what is mamey,2,40.0
+567,768208,1547475,what is mamey,3,30.0
+568,768208,2568210,what is mamey,4,24.0
+569,768208,4000395,what is mamey,5,20.0
+570,768208,3907771,what is mamey,6,17.142857142857142
+571,768208,3256185,what is mamey,7,15.0
+572,768208,7728885,what is mamey,8,13.333333333333334
+573,768208,1747568,what is mamey,9,12.0
+574,768208,813096,what is mamey,10,10.909090909090908
+575,768208,8525683,what is mamey,11,10.0
+576,877809,35109,what metal are hip replacements made of,0,120.0
+577,877809,1550610,what metal are hip replacements made of,1,60.0
+578,877809,5092506,what metal are hip replacements made of,2,40.0
+579,877809,1030816,what metal are hip replacements made of,3,30.0
+580,877809,7305954,what metal are hip replacements made of,4,24.0
+581,877809,1050327,what metal are hip replacements made of,5,20.0
+582,877809,4626614,what metal are hip replacements made of,6,17.142857142857142
+583,877809,5037399,what metal are hip replacements made of,7,15.0
+584,877809,8703650,what metal are hip replacements made of,8,13.333333333333334
+585,877809,4879501,what metal are hip replacements made of,9,12.0
+586,877809,3193868,what metal are hip replacements made of,10,10.909090909090908
+587,877809,1908891,what metal are hip replacements made of,11,10.0
+588,911232,8816622,what type of conflict does della face in o henry the gift of the magi,0,120.0
+589,911232,2999933,what type of conflict does della face in o henry the gift of the magi,1,60.0
+590,911232,8816623,what type of conflict does della face in o henry the gift of the magi,2,40.0
+591,911232,2999926,what type of conflict does della face in o henry the gift of the magi,3,30.0
+592,911232,4967299,what type of conflict does della face in o henry the gift of the magi,4,24.0
+593,911232,7486721,what type of conflict does della face in o henry the gift of the magi,5,20.0
+594,911232,8816625,what type of conflict does della face in o henry the gift of the magi,6,17.142857142857142
+595,911232,6928655,what type of conflict does della face in o henry the gift of the magi,7,15.0
+596,911232,8816617,what type of conflict does della face in o henry the gift of the magi,8,13.333333333333334
+597,911232,2999927,what type of conflict does della face in o henry the gift of the magi,9,12.0
+598,911232,7238675,what type of conflict does della face in o henry the gift of the magi,10,10.909090909090908
+599,911232,1879475,what type of conflict does della face in o henry the gift of the magi,11,10.0
+600,914916,8129165,what type of tissue are bronchioles,0,120.0
+601,914916,3253278,what type of tissue are bronchioles,1,60.0
+602,914916,4955072,what type of tissue are bronchioles,2,40.0
+603,914916,5122803,what type of tissue are bronchioles,3,30.0
+604,914916,3759383,what type of tissue are bronchioles,4,24.0
+605,914916,4433574,what type of tissue are bronchioles,5,20.0
+606,914916,4937629,what type of tissue are bronchioles,6,17.142857142857142
+607,914916,3587025,what type of tissue are bronchioles,7,15.0
+608,914916,1011558,what type of tissue are bronchioles,8,13.333333333333334
+609,914916,4787963,what type of tissue are bronchioles,9,12.0
+610,914916,644104,what type of tissue are bronchioles,10,10.909090909090908
+611,914916,268445,what type of tissue are bronchioles,11,10.0
+612,938400,3088754,when did family feud come out,0,120.0
+613,938400,47286,when did family feud come out,1,60.0
+614,938400,3088747,when did family feud come out,2,40.0
+615,938400,3353762,when did family feud come out,3,30.0
+616,938400,47290,when did family feud come out,4,24.0
+617,938400,6769072,when did family feud come out,5,20.0
+618,938400,5833738,when did family feud come out,6,17.142857142857142
+619,938400,2958100,when did family feud come out,7,15.0
+620,938400,790225,when did family feud come out,8,13.333333333333334
+621,938400,2962212,when did family feud come out,9,12.0
+622,938400,7004409,when did family feud come out,10,10.909090909090908
+623,938400,2958107,when did family feud come out,11,10.0
+624,940547,2625173,when did rock n roll begin,0,120.0
+625,940547,4664999,when did rock n roll begin,1,60.0
+626,940547,1383186,when did rock n roll begin,2,40.0
+627,940547,8219245,when did rock n roll begin,3,30.0
+628,940547,7302398,when did rock n roll begin,4,24.0
+629,940547,4836421,when did rock n roll begin,5,20.0
+630,940547,755181,when did rock n roll begin,6,17.142857142857142
+631,940547,7848061,when did rock n roll begin,7,15.0
+632,940547,2699754,when did rock n roll begin,8,13.333333333333334
+633,940547,7259153,when did rock n roll begin,9,12.0
+634,940547,8219248,when did rock n roll begin,10,10.909090909090908
+635,940547,4380927,when did rock n roll begin,11,10.0
+636,997622,73465,where is the show shameless filmed,0,120.0
+637,997622,5430574,where is the show shameless filmed,1,60.0
+638,997622,4421160,where is the show shameless filmed,2,40.0
+639,997622,2182275,where is the show shameless filmed,3,30.0
+640,997622,3604711,where is the show shameless filmed,4,24.0
+641,997622,4643389,where is the show shameless filmed,5,20.0
+642,997622,4543867,where is the show shameless filmed,6,17.142857142857142
+643,997622,8813537,where is the show shameless filmed,7,15.0
+644,997622,73461,where is the show shameless filmed,8,13.333333333333334
+645,997622,3252036,where is the show shameless filmed,9,12.0
+646,997622,4973214,where is the show shameless filmed,10,10.909090909090908
+647,997622,1860240,where is the show shameless filmed,11,10.0
