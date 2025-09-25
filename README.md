@@ -96,8 +96,3 @@ python3 -m evaluation.evaluate \
   --dataset-name trecdl19-judged \
   --result-path ./files/results/LLM_Results/0S/bm25.gpt-4o-mini.dl19.t100.R42-W20.S10.res
 ```
-
-
----
-
-*End of README*
